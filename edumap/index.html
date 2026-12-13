@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF8FB">
+<meta property="og:title" content="POPPY PEOPLE EDU MAP">
+<meta property="og:description" content="2027 시즌 파피피플 교육·세미나 일정 5건 — 온라인 2 · 대구/광주 3 · 문의 010-7682-6287">
+<meta property="og:type" content="website">
+<title>POPPY PEOPLE EDU MAP</title>
+<style>
+  :root{
+    --bg:#FAF8FB;
+    --paper:#FFFFFF;
+    --ink:#241E28;
+    --ink-2:#3C3145;
+    --muted:#7C6E87;
+    --line:#E8E0EF;
+    --line-2:#F0EAF6;
+    --accent:#755E85;
+    --accent-2:#9C84AF;
+    --lav:#ECE4F3;
+    --lav-2:#E1D3EE;
+    --chip:#F1EBF7;
+    --wm:#6C5581;
+    --thread:#DACCE8;
+    --pass-1:#F3ECF8;
+    --pass-2:#E6D9F1;
+    --scrim:rgba(36,30,40,.42);
+    --shadow:0 18px 40px -22px rgba(74,52,92,.34);
+    --shadow-soft:0 6px 18px -12px rgba(74,52,92,.30);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#151218;
+      --paper:#1E1A24;
+      --ink:#F2EDF6;
+      --ink-2:#E2D9E9;
+      --muted:#A594B2;
+      --line:#2D2635;
+      --line-2:#241E2C;
+      --accent:#CBB2DE;
+      --accent-2:#A98EC0;
+      --lav:#2A2233;
+      --lav-2:#372C45;
+      --chip:#272031;
+      --wm:#D5BFE6;
+      --thread:#3A2F47;
+      --pass-1:#2C2436;
+      --pass-2:#241D2C;
+      --scrim:rgba(6,4,8,.62);
+      --shadow:0 20px 46px -24px rgba(0,0,0,.8);
+      --shadow-soft:0 8px 22px -14px rgba(0,0,0,.7);
+    }
+  }
+
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:15px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  ul,ol{margin:0;padding:0;list-style:none}
+  h1,h2,h3,p,dl,dd{margin:0}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+
+  .wrap{
+    max-width:980px;
+    margin:0 auto;
+    padding:calc(env(safe-area-inset-top, 0px) + 84px) 20px calc(env(safe-area-inset-bottom, 0px) + 54px);
+  }
+
+  /* ── 시즌 패스 헤더 ─────────────────────────────── */
+  .pass{
+    position:relative;
+    padding:26px 22px 0;
+    border-radius:20px;
+    background:linear-gradient(158deg, var(--pass-1) 0%, var(--pass-2) 72%);
+    border:1px solid rgba(148,120,172,.16);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .eyebrow{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:9.5px;
+    font-weight:600;
+    letter-spacing:.26em;
+    text-transform:uppercase;
+    color:var(--accent);
+    white-space:nowrap;
+  }
+  .eyebrow .rule{flex:1 1 auto;height:1px;min-width:12px;background:currentColor;opacity:.34}
+  .eyebrow span.t{flex:0 0 auto}
+
+  .wordmark{
+    margin:16px 0 0;
+    font-family:"Bodoni Moda","Didot","Bodoni 72",Baskerville,"Times New Roman",Georgia,serif;
+    font-weight:500;
+    font-size:clamp(29px, 8.2vw, 40px);
+    line-height:1.02;
+    letter-spacing:.005em;
+    color:var(--wm);
+  }
+  .wordmark span{display:block;white-space:nowrap}
+  .wordmark .l2{margin-top:.06em;padding-left:.06em;color:var(--accent)}
+
+  .tagline{
+    margin:14px 0 0;
+    font-size:13px;
+    color:var(--accent);
+    opacity:.92;
+    letter-spacing:.02em;
+  }
+
+  .facts{
+    position:relative;
+    display:flex;
+    align-items:stretch;
+    gap:0;
+    margin-top:22px;
+    padding:14px 0 16px;
+    border-top:1px solid rgba(148,120,172,.22);
+    font-variant-numeric:tabular-nums;
+  }
+  .facts::before,.facts::after{
+    content:"";
+    position:absolute;
+    top:-9px;
+    width:18px;height:18px;
+    border-radius:50%;
+    background:var(--bg);
+    border:1px solid rgba(148,120,172,.22);
+  }
+  .facts::before{left:-31px}
+  .facts::after{right:-31px}
+  .facts li{
+    flex:1 1 0;
+    min-width:0;
+    padding:0 10px;
+    border-left:1px solid rgba(148,120,172,.20);
+  }
+  .facts li:first-child{padding-left:0;border-left:0}
+  .facts li:last-child{padding-right:0;text-align:right}
+  .facts b{
+    display:block;
+    font-family:"Bodoni Moda","Didot","Bodoni 72",Baskerville,"Times New Roman",Georgia,serif;
+    font-weight:500;
+    font-size:19px;
+    line-height:1.1;
+    color:var(--wm);
+  }
+  .facts span{
+    display:block;
+    margin-top:3px;
+    font-size:10.5px;
+    letter-spacing:.06em;
+    color:var(--accent);
+    opacity:.82;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+
+  /* ── 필터 ─────────────────────────────────────── */
+  .filters{margin:24px 0 0}
+  .tabs{
+    display:flex;
+    gap:3px;
+    padding:4px;
+    width:fit-content;
+    max-width:100%;
+    background:var(--chip);
+    border-radius:999px;
+    border:1px solid var(--line-2);
+  }
+  .tab{
+    padding:8px 17px;
+    border-radius:999px;
+    font-size:13.5px;
+    font-weight:600;
+    color:var(--muted);
+    letter-spacing:.01em;
+    transition:background .18s ease, color .18s ease, box-shadow .18s ease;
+  }
+  .tab[aria-selected="true"]{
+    background:var(--paper);
+    color:var(--ink);
+    box-shadow:var(--shadow-soft);
+  }
+
+  .regionrow{display:flex;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .regionrow .lb{
+    font-size:10.5px;
+    letter-spacing:.14em;
+    color:var(--muted);
+    text-transform:uppercase;
+    flex:0 0 auto;
+  }
+  .chips{display:flex;gap:6px;flex-wrap:wrap;min-width:0}
+  .chip{
+    padding:5px 11px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    font-size:12px;
+    font-weight:500;
+    color:var(--muted);
+    transition:color .16s ease, border-color .16s ease, background .16s ease;
+  }
+  .chip[aria-pressed="true"]{
+    border-color:var(--accent);
+    color:var(--accent);
+    background:var(--lav);
+    font-weight:600;
+  }
+
+  /* ── 목록 머리 ─────────────────────────────────── */
+  .listhead{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    gap:12px;
+    margin:28px 0 4px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--line);
+  }
+  .listhead h2{
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.02em;
+    color:var(--ink-2);
+  }
+  .listhead h2 em{font-style:normal;color:var(--muted);font-weight:500}
+  .listhead .n{
+    font-family:"Bodoni Moda","Didot","Bodoni 72",Baskerville,"Times New Roman",Georgia,serif;
+    font-size:12px;
+    letter-spacing:.16em;
+    color:var(--accent);
+    font-variant-numeric:tabular-nums;
+    white-space:nowrap;
+  }
+  .hint{margin:9px 0 0;font-size:11.5px;color:var(--muted);opacity:.9}
+
+  /* ── 일정 카드 ─────────────────────────────────── */
+  .list{
+    position:relative;
+    margin-top:14px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .list::before{
+    content:"";
+    position:absolute;
+    left:38px;
+    top:16px;
+    bottom:16px;
+    width:0;
+    border-left:1px dashed var(--thread);
+    z-index:0;
+  }
+  .ev{position:relative;z-index:1}
+  .ev-btn{
+    display:grid;
+    grid-template-columns:76px minmax(0,1fr) 14px;
+    align-items:center;
+    gap:14px;
+    width:100%;
+    padding:12px 12px 12px 0;
+    border-radius:16px;
+    text-align:left;
+    transition:background .18s ease, transform .12s ease;
+  }
+  .ev-btn:hover{background:rgba(117,94,133,.055)}
+  @media (prefers-color-scheme: dark){ .ev-btn:hover{background:rgba(203,178,222,.075)} }
+  .ev-btn:active{transform:scale(.995)}
+
+  .stub{
+    width:76px;
+    min-width:76px;
+    align-self:start;
+    padding:10px 4px 9px;
+    border-radius:13px;
+    background:var(--lav);
+    border:1px solid rgba(148,120,172,.18);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:1px;
+  }
+  .stub .d{
+    font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;
+    font-weight:550;
+    font-size:15px;
+    line-height:1.15;
+    letter-spacing:.01em;
+    color:var(--wm);
+    white-space:nowrap;
+  }
+  .stub .reg{
+    margin-top:4px;
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:.04em;
+    color:var(--accent);
+    white-space:nowrap;
+  }
+
+  .ev-body{min-width:0;display:block}
+  .ev-title{
+    display:block;
+    font-size:16.5px;
+    font-weight:600;
+    line-height:1.32;
+    letter-spacing:-.005em;
+    color:var(--ink);
+    overflow-wrap:break-word;
+    word-break:keep-all;
+  }
+  .ev-sub{
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+    margin-top:5px;
+    font-size:12.5px;
+    line-height:1.45;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  .fee{
+    display:inline-block;
+    margin-top:7px;
+    padding:2.5px 8px;
+    border-radius:6px;
+    background:var(--lav);
+    color:var(--accent);
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:.01em;
+    white-space:nowrap;
+  }
+  .chev{color:var(--accent-2);opacity:.7;display:flex;align-items:center;justify-content:center}
+
+  .empty{
+    margin-top:26px;
+    padding:34px 18px;
+    border-radius:16px;
+    border:1px dashed var(--line);
+    text-align:center;
+    color:var(--muted);
+    font-size:13px;
+  }
+  .empty b{display:block;color:var(--ink-2);font-size:14px;margin-bottom:6px;font-weight:600}
+  .empty p{font-size:12.5px}
+  .empty button{
+    display:block;
+    margin:16px auto 0;
+    padding:9px 18px;
+    border-radius:999px;
+    border:1px solid var(--accent);
+    color:var(--accent);
+    font-size:12.5px;
+    font-weight:600;
+    background:var(--paper);
+  }
+
+  /* ── 푸터 ─────────────────────────────────────── */
+  .foot{
+    margin-top:38px;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+  }
+  .foot .brand{
+    font-family:"Bodoni Moda","Didot","Bodoni 72",Baskerville,"Times New Roman",Georgia,serif;
+    font-size:13px;
+    letter-spacing:.18em;
+    color:var(--wm);
+  }
+  .foot .brand em{font-style:normal;font-family:Pretendard,sans-serif;font-size:11.5px;letter-spacing:.02em;color:var(--muted);margin-left:8px}
+  .foot p{
+    margin-top:9px;
+    font-size:11.5px;
+    line-height:1.62;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  .foot .tel{
+    display:inline-block;
+    margin-top:12px;
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--accent);
+    text-decoration:none;
+    border-bottom:1px solid rgba(117,94,133,.35);
+    padding-bottom:1px;
+  }
+  .foot .tel span{font-weight:500;color:var(--muted);font-size:11px;letter-spacing:.02em}
+  .foot .sig{margin-top:18px;font-size:10px;letter-spacing:.22em;color:var(--muted);opacity:.6;text-transform:uppercase}
+
+  /* ── 상세 시트 ────────────────────────────────── */
+  .scrim{
+    position:fixed;
+    inset:0;
+    z-index:60;
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    background:var(--scrim);
+    -webkit-backdrop-filter:blur(3px);
+    backdrop-filter:blur(3px);
+    animation:fade .2s ease both;
+  }
+  .scrim[hidden]{display:none}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes rise{from{transform:translateY(28px);opacity:0}to{transform:translateY(0);opacity:1}}
+
+  .sheet{
+    position:relative;
+    width:100%;
+    max-width:560px;
+    max-height:88vh;
+    overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior:contain;
+    background:var(--paper);
+    border-radius:24px 24px 0 0;
+    padding:10px 22px calc(env(safe-area-inset-bottom, 0px) + 26px);
+    box-shadow:0 -20px 50px -20px rgba(36,30,40,.4);
+    animation:rise .26s cubic-bezier(.2,.8,.2,1) both;
+  }
+  .grab{
+    width:38px;height:4px;border-radius:99px;
+    background:var(--line);
+    margin:0 auto 14px;
+  }
+  .s-x{
+    position:absolute;
+    top:14px;right:14px;
+    width:34px;height:34px;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:50%;
+    background:var(--chip);
+    color:var(--muted);
+  }
+  .s-eyebrow{
+    display:flex;align-items:center;gap:8px;
+    font-size:9.5px;font-weight:600;letter-spacing:.2em;
+    color:var(--accent);
+    text-transform:uppercase;
+    padding-right:40px;
+  }
+  .s-eyebrow .dot{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.5}
+  .s-title{
+    margin-top:12px;
+    font-size:clamp(20px, 5.6vw, 24px);
+    font-weight:700;
+    line-height:1.3;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    padding-right:20px;
+  }
+  .s-title .co{
+    display:block;
+    margin-top:6px;
+    font-size:12.5px;
+    font-weight:500;
+    color:var(--muted);
+    letter-spacing:.01em;
+  }
+
+  .spec{
+    margin-top:20px;
+    border-top:1px solid var(--line);
+  }
+  .spec > div{
+    display:grid;
+    grid-template-columns:64px minmax(0,1fr);
+    gap:10px;
+    padding:11px 0;
+    border-bottom:1px solid var(--line-2);
+  }
+  .spec dt{
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:.06em;
+    color:var(--muted);
+    padding-top:1px;
+  }
+  .spec dd{font-size:13.5px;line-height:1.5;color:var(--ink-2);word-break:keep-all}
+  .spec dd .nw{white-space:nowrap}
+
+  .s-block{margin-top:22px}
+  .s-h{
+    font-size:10.5px;
+    font-weight:700;
+    letter-spacing:.16em;
+    color:var(--accent);
+    text-transform:uppercase;
+  }
+  .topics{margin-top:10px;display:flex;flex-direction:column;gap:8px}
+  .topics li{
+    display:grid;
+    grid-template-columns:22px minmax(0,1fr);
+    gap:6px;
+    font-size:13.5px;
+    line-height:1.48;
+    color:var(--ink-2);
+    word-break:keep-all;
+  }
+  .topics li i{
+    font-style:normal;
+    font-family:"Bodoni Moda","Didot","Bodoni 72",Baskerville,"Times New Roman",Georgia,serif;
+    font-size:11px;
+    letter-spacing:.06em;
+    color:var(--accent);
+    padding-top:3px;
+  }
+  .topics.single li{grid-template-columns:1fr}
+  .topics.single li i{display:none}
+
+  .note{
+    margin-top:22px;
+    padding:14px 15px;
+    border-radius:12px;
+    background:var(--lav);
+    border:1px solid rgba(148,120,172,.16);
+  }
+  .note b{
+    display:block;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:.14em;
+    color:var(--accent);
+    text-transform:uppercase;
+  }
+  .note p{margin-top:7px;font-size:12.5px;line-height:1.6;color:var(--ink-2);word-break:keep-all}
+
+  .contact{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+  .contact a,.contact span.k{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    padding:10px 14px;
+    border-radius:11px;
+    border:1px solid var(--line);
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--ink-2);
+    text-decoration:none;
+    line-height:1.3;
+  }
+  .contact a{border-color:var(--accent);color:var(--accent)}
+  .contact a small,.contact span.k small{font-weight:500;font-size:10.5px;color:var(--muted);letter-spacing:.02em}
+  .s-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .s-actions a{
+    flex:1 1 160px;min-height:46px;padding:0 16px;border-radius:12px;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    font-size:13.5px;font-weight:650;text-decoration:none;
+  }
+  .s-actions a.primary{background:var(--accent);color:#fff}
+  .s-actions a.secondary{border:1px solid var(--line);color:var(--ink);background:transparent}
+  .s-foot{margin-top:18px;font-size:11px;line-height:1.6;color:var(--muted);word-break:keep-all}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  }
+
+  /* ── 넓은 화면 ───────────────────────────────── */
+  @media (min-width:880px){
+    .wrap{padding-top:calc(env(safe-area-inset-top, 0px) + 92px);padding-bottom:56px}
+    .pass{padding:32px 34px 0;border-radius:24px}
+    .pass{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:0 48px}
+    .eyebrow{grid-column:1 / -1}
+    .wordmark{grid-column:1;font-size:40px}
+    .tagline{grid-column:1;margin-bottom:0}
+    .facts{grid-column:2;grid-row:2 / span 2;margin:0;padding:4px 0 6px;border-top:0;align-self:end;min-width:290px}
+    .facts li{text-align:center}
+    .facts li:last-child{text-align:center}
+    .facts::before,.facts::after{display:none}
+    .list{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .list::before{display:none}
+    .ev-btn{background:var(--paper);border:1px solid var(--line);padding:14px 12px 14px 14px;border-radius:18px;height:100%}
+    .ev-btn:hover{background:var(--paper);border-color:var(--lav-2);box-shadow:var(--shadow-soft)}
+    .listhead{margin-top:34px}
+    .scrim{align-items:center;padding:32px}
+    .sheet{max-width:520px;border-radius:22px;padding:26px 28px 30px;max-height:82vh}
+    .grab{display:none}
+    .s-x{top:18px;right:18px}
+  }
+  @media (min-width:880px) and (max-width:1000px){
+    .facts{min-width:250px}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="pass">
+    <p class="eyebrow"><span class="rule" aria-hidden="true"></span><span class="t">2027 Education Network</span><span class="rule" aria-hidden="true"></span></p>
+    <h1 class="wordmark"><span>POPPY PEOPLE</span><span class="l2">EDU MAP</span></h1>
+    <p class="tagline">700+ 원장님과 함께하는 교육 플랫폼</p>
+    <ul class="facts">
+      <li><b>05</b><span>세션</span></li>
+      <li><b>02</b><span>온라인</span></li>
+      <li><b>03</b><span>오프라인</span></li>
+    </ul>
+  </header>
+
+  <nav class="filters" aria-label="일정 필터">
+    <div class="tabs" role="tablist" aria-label="월 선택">
+      <button class="tab" role="tab" data-month="all" aria-selected="true">전체</button>
+      <button class="tab" role="tab" data-month="1" aria-selected="false">1월</button>
+      <button class="tab" role="tab" data-month="2" aria-selected="false">2월</button>
+    </div>
+    <div class="regionrow">
+      <span class="lb">지역</span>
+      <div class="chips" role="group" aria-label="지역 선택">
+        <button class="chip" data-region="all" aria-pressed="true">전체</button>
+        <button class="chip" data-region="온라인" aria-pressed="false">온라인</button>
+        <button class="chip" data-region="대구" aria-pressed="false">대구</button>
+        <button class="chip" data-region="광주" aria-pressed="false">광주</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="listhead">
+    <h2 id="scope">전체 일정</h2>
+    <span class="n" id="count" aria-live="polite">05 SESSIONS</span>
+  </div>
+  <p class="hint">카드를 누르면 시간·참가비·문의 안내가 열립니다.</p>
+
+  <ul class="list" id="list"></ul>
+
+  <div class="empty" id="empty" hidden>
+    <b>해당 조건의 일정이 없습니다</b>
+    <p>다른 월이나 지역을 선택해 보세요.</p>
+    <button type="button" id="reset">전체 일정 보기</button>
+  </div>
+
+  <footer class="foot">
+    <div class="brand">POPPY BEAUTY<em>파피뷰티 아카데미</em></div>
+    <p>2027 시즌 세미나·교육 일정 안내입니다. 신청과 변경은 파피피플 단톡방 공지로 드립니다.<br>일정과 참가비는 사정에 따라 조정될 수 있습니다.</p>
+    <a class="tel" href="tel:01076826287">010-7682-6287 <span>· 파피뷰티 문의</span></a>
+    <p class="sig">POPPY PEOPLE · EDU MAP 2027</p>
+  </footer>
+</main>
+
+<div class="scrim" id="scrim" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sTitle" id="sheet">
+    <div class="grab" aria-hidden="true"></div>
+    <button class="s-x" id="sClose" type="button" aria-label="상세 안내 닫기">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 2.5l9 9M11.5 2.5l-9 9"/></svg>
+    </button>
+    <p class="s-eyebrow"><span id="sNo">Session 01</span><span class="dot" aria-hidden="true"></span><span id="sReg">온라인</span></p>
+    <h2 class="s-title" id="sTitle">—</h2>
+    <dl class="spec" id="sSpec"></dl>
+    <div class="s-block" id="sTopicWrap" hidden>
+      <h3 class="s-h" id="sTopicHead">Curriculum</h3>
+      <ul class="topics" id="sTopics"></ul>
+    </div>
+    <div class="note">
+      <b>안내</b>
+      <p id="sNote">—</p>
+    </div>
+    <div class="s-actions" id="sActions" hidden></div>
+    <div class="contact">
+      <a href="tel:01076826287">010-7682-6287 <small>전화 문의</small></a>
+      <span class="k">파피피플 단톡방 <small>공지 확인</small></span>
+    </div>
+    <p class="s-foot">신청 폼이 없는 일정은 확정되는 대로 단톡방 공지에 올라갑니다. 문의 시 세미나 이름과 날짜를 함께 알려주세요.</p>
+  </div>
+</div>
+
+<noscript>
+  <div style="padding:20px;font-size:13px;color:#7C6E87">일정 목록을 보려면 자바스크립트를 켜 주세요. 문의 010-7682-6287</div>
+</noscript>
+
+<script>
+(function(){
+  "use strict";
+
+  var EVENTS = [
+    {
+      id:"e1", month:1, region:"온라인", date:"01.12", iso:"2027-01-12", dow:"화요일",
+      title:"파피클리닉 구매자 교육", co:"",
+      sub:"밤 9시 · 12월 이벤트 3개 이상 구매자",
+      fee:"",
+      spec:[["일시","2027년 1월 12일 화요일|밤 9시 (21:00)"],
+            ["진행","온라인"],
+            ["대상","파피클리닉 12월 이벤트 3개 이상 구매자"]],
+      topics:[],
+      note:"참여 방법과 준비 사항은 파피피플 단톡방 공지로 안내드립니다. 12월 이벤트 3개 이상 구매자 대상 교육입니다."
+    },
+    {
+      id:"e2", month:1, region:"온라인", date:"01.15", iso:"2027-01-15", dow:"금요일",
+      title:"파피클리닉 구매자 교육", co:"",
+      sub:"낮 1시 · 12월 이벤트 3개 이상 구매자",
+      fee:"",
+      spec:[["일시","2027년 1월 15일 금요일|낮 1시 (13:00)"],
+            ["진행","온라인"],
+            ["대상","파피클리닉 12월 이벤트 3개 이상 구매자"]],
+      topics:[],
+      note:"참여 방법과 준비 사항은 파피피플 단톡방 공지로 안내드립니다. 12월 이벤트 3개 이상 구매자 대상 교육입니다."
+    },
+    {
+      id:"e3", month:1, region:"광주", date:"01.17", iso:"2027-01-17", dow:"일요일",
+      title:"2027 뷰티 트렌드 세미나", co:"글로벌대한뷰티기술교육협회 주최", mTitle:"2027 뷰티 트렌드 세미나 in 광주",
+      sub:"오후 1시 – 8시 · 애니메 연장 · 립타투 · 미니타투 · 마케팅",
+      fee:"참가비 2만원",
+      spec:[["일시","2027년 1월 17일 일요일|오후 1시 – 8시 [[(13:00–20:00)]]"],
+            ["장소","광주 (상세 위치는 아래 안내 블로그 확인)"],
+            ["주최","글로벌대한뷰티기술교육협회"],
+            ["참가비","2만원"]],
+      label:"Curriculum",
+      topics:["애니메 연장","입술 — 맑은 립타투","미니타투","선택받는 뷰티샵의 마케팅 전략"],
+      applyUrl:"https://naver.me/GhwTm00s",
+      infoUrl:"https://m.blog.naver.com/eihwaz_official/224485013940",
+      note:"상세 장소와 안내는 아래 블로그에서 확인하시고, 신청 폼으로 바로 접수해 주세요."
+    },
+    {
+      id:"e4", month:1, region:"대구", date:"01.24", iso:"2027-01-24", dow:"일요일",
+      title:"속눈썹펌 세미나", co:"onesome뷰티 × poppy뷰티 · 글로벌대한뷰티기술교육협회 주최", mTitle:"속눈썹펌 세미나",
+      sub:"오후 1시 – 4시 · 알고 나면 달라지는 속눈썹펌의 기본 10가지",
+      fee:"참가비 2만원",
+      spec:[["일시","2027년 1월 24일 일요일|오후 1시 – 4시 [[(13:00–16:00)]]"],
+            ["장소","대구"],
+            ["주최","글로벌대한뷰티기술교육협회"],
+            ["참가비","2만원"]],
+      label:"Seminar Topic",
+      topics:["알고 나면 달라지는 속눈썹펌의 기본 10가지"],
+      applyUrl:"https://naver.me/xRgzRAEI",
+      note:"오후 1시–4시 진행됩니다. 아래 신청 폼으로 바로 접수해 주세요."
+    },
+    {
+      id:"e5", month:2, region:"대구", date:"02.14", iso:"2027-02-14", dow:"일요일",
+      title:"파피피플 정모", co:"2027년 새해 첫 이벤트",
+      sub:"오후 1시 – 4시 · LED · 펌 포인트",
+      fee:"1인 3만원 · 1+1 함께 오면 5만원",
+      spec:[["일시","2027년 2월 14일 일요일|오후 1시 – 4시 [[(13:00–16:00)]]"],
+            ["장소","대구"],
+            ["참가비","1인 3만원|1+1 함께 오면 5만원 [[(함께 오면 할인)]]"]],
+      label:"Program",
+      topics:["LED","펌 포인트","너와 나 같이 함께 성장하자 (1+1 5만원)"],
+      note:"2027년 새해 첫 이벤트입니다. 함께 오시면 1+1 5만원으로 할인됩니다. 상세 장소는 파피피플 단톡방 공지로 안내드립니다."
+    }
+  ];
+
+  var listEl   = document.getElementById("list");
+  var emptyEl  = document.getElementById("empty");
+  var scopeEl  = document.getElementById("scope");
+  var countEl  = document.getElementById("count");
+  var tabs     = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var chips    = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+
+  var scrim    = document.getElementById("scrim");
+  var sheet    = document.getElementById("sheet");
+  var sClose   = document.getElementById("sClose");
+  var sNo      = document.getElementById("sNo");
+  var sReg     = document.getElementById("sReg");
+  var sTitle   = document.getElementById("sTitle");
+  var sSpec    = document.getElementById("sSpec");
+  var sNote    = document.getElementById("sNote");
+  var sTopics  = document.getElementById("sTopics");
+  var sTopicWrap = document.getElementById("sTopicWrap");
+  var sTopicHead = document.getElementById("sTopicHead");
+  var sActions = document.getElementById("sActions");
+
+  var state = { month:"all", region:"all" };
+
+  /* 세션 동안만 기억 (기기별 선택) */
+  try{
+    var sm = sessionStorage.getItem("edu.month");
+    var sr = sessionStorage.getItem("edu.region");
+    if(sm === "all" || sm === "1" || sm === "2") state.month = sm;
+    if(["all","온라인","대구","광주"].indexOf(sr) > -1) state.region = sr;
+  }catch(e){}
+
+  function save(){
+    try{
+      sessionStorage.setItem("edu.month", state.month);
+      sessionStorage.setItem("edu.region", state.region);
+    }catch(e){}
+  }
+
+  var CHEV = '<svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 1.5l5 5-5 5"/></svg>';
+
+  function cardHTML(ev){
+    return '<li class="ev" data-month="'+ev.month+'" data-region="'+ev.region+'">'
+      + '<button type="button" class="ev-btn" data-id="'+ev.id+'" aria-label="'+ev.date+' '+esc(ev.title)+' 상세 안내 열기">'
+      +   '<span class="stub"><b class="d">'+ev.date+'</b><span class="reg">'+ev.region+'</span></span>'
+      +   '<span class="ev-body">'
+      +     '<span class="ev-title">'+esc(ev.title)+'</span>'
+      +     '<span class="ev-sub">'+esc(ev.sub)+'</span>'
+      +     (ev.fee ? '<span class="fee">'+esc(ev.fee)+'</span>' : '')
+      +   '</span>'
+      +   '<span class="chev" aria-hidden="true">'+CHEV+'</span>'
+      + '</button></li>';
+  }
+
+  function esc(s){
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+
+  /* "|" 는 줄바꿈, "[[ ]]" 안은 줄바꿈 없이 한 덩어리로 */
+  function fmtSpec(s){
+    return esc(s)
+      .replace(/\[\[/g, '<span class="nw">').replace(/\]\]/g, '</span>')
+      .replace(/\|/g, "<br>");
+  }
+
+  function render(){
+    var out = [];
+    for(var i=0;i<EVENTS.length;i++){
+      var ev = EVENTS[i];
+      if(state.month !== "all" && String(ev.month) !== state.month) continue;
+      if(state.region !== "all" && ev.region !== state.region) continue;
+      out.push(cardHTML(ev));
+    }
+    listEl.innerHTML = out.join("");
+    emptyEl.hidden = out.length > 0;
+
+    var n = out.length < 10 ? "0" + out.length : String(out.length);
+    countEl.textContent = n + (out.length === 1 ? " SESSION" : " SESSIONS");
+
+    var mLabel = state.month === "all" ? "전체" : state.month + "월";
+    var rLabel = state.region === "all" ? "모든 지역" : state.region;
+    scopeEl.innerHTML = esc(mLabel) + ' 일정 <em>· ' + esc(rLabel) + '</em>';
+  }
+
+  function syncUI(){
+    tabs.forEach(function(t){ t.setAttribute("aria-selected", String(t.dataset.month === state.month)); });
+    chips.forEach(function(c){ c.setAttribute("aria-pressed", String(c.dataset.region === state.region)); });
+  }
+
+  tabs.forEach(function(t){
+    t.addEventListener("click", function(){
+      state.month = t.dataset.month;
+      save(); syncUI(); render();
+    });
+  });
+  chips.forEach(function(c){
+    c.addEventListener("click", function(){
+      state.region = c.dataset.region;
+      save(); syncUI(); render();
+    });
+  });
+  document.getElementById("reset").addEventListener("click", function(){
+    state.month = "all"; state.region = "all";
+    save(); syncUI(); render();
+  });
+
+  /* ── 상세 시트 ─────────────────────────────── */
+  var lastFocus = null;
+
+  function pad2(n){ return n < 10 ? "0" + n : String(n); }
+
+  function openSheet(ev, index){
+    sNo.textContent = "Session " + pad2(index + 1);
+    sReg.textContent = ev.region;
+    sTitle.innerHTML = esc(ev.mTitle || ev.title) + (ev.co ? '<span class="co">'+esc(ev.co)+'</span>' : '');
+
+    var rows = "";
+    for(var i=0;i<ev.spec.length;i++){
+      rows += "<div><dt>"+esc(ev.spec[i][0])+"</dt><dd>"+fmtSpec(ev.spec[i][1])+"</dd></div>";
+    }
+    sSpec.innerHTML = rows;
+
+    if(ev.topics && ev.topics.length){
+      var t = "";
+      for(var j=0;j<ev.topics.length;j++){
+        t += '<li><i>'+pad2(j+1)+'</i><span>'+esc(ev.topics[j])+'</span></li>';
+      }
+      sTopics.innerHTML = t;
+      sTopics.className = ev.topics.length === 1 ? "topics single" : "topics";
+      sTopicHead.textContent = ev.label || "Curriculum";
+      sTopicWrap.hidden = false;
+    }else{
+      sTopics.innerHTML = "";
+      sTopicWrap.hidden = true;
+    }
+
+    sNote.textContent = ev.note;
+    if(ev.applyUrl || ev.infoUrl){
+      var act = "";
+      if(ev.applyUrl) act += '<a class="primary" href="'+esc(ev.applyUrl)+'" target="_blank" rel="noopener">신청하기 ↗</a>';
+      if(ev.infoUrl) act += '<a class="secondary" href="'+esc(ev.infoUrl)+'" target="_blank" rel="noopener">장소·안내 블로그 ↗</a>';
+      sActions.innerHTML = act;
+      sActions.hidden = false;
+    }else{
+      sActions.innerHTML = "";
+      sActions.hidden = true;
+    }
+
+    lastFocus = document.activeElement;
+    scrim.hidden = false;
+    sheet.scrollTop = 0;
+    document.body.style.overflow = "hidden";
+    sClose.focus({preventScroll:true});
+  }
+
+  function closeSheet(){
+    if(scrim.hidden) return;
+    scrim.hidden = true;
+    document.body.style.overflow = "";
+    if(lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
+    lastFocus = null;
+  }
+
+  listEl.addEventListener("click", function(e){
+    var btn = e.target.closest(".ev-btn");
+    if(!btn) return;
+    var ev = null, idx = 0;
+    for(var i=0;i<EVENTS.length;i++){
+      if(EVENTS[i].id === btn.dataset.id){ ev = EVENTS[i]; idx = i; break; }
+    }
+    if(ev) openSheet(ev, idx);
+  });
+
+  sClose.addEventListener("click", closeSheet);
+  scrim.addEventListener("click", function(e){ if(e.target === scrim) closeSheet(); });
+
+  document.addEventListener("keydown", function(e){
+    if(scrim.hidden) return;
+    if(e.key === "Escape"){ e.preventDefault(); closeSheet(); return; }
+    if(e.key === "Tab"){
+      var f = sheet.querySelectorAll('a[href], button, [tabindex]:not([tabindex="-1"])');
+      if(!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
+  });
+
+  syncUI();
+  render();
+})();
+</script>
+</body>
+</html>
