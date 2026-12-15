@@ -602,6 +602,112 @@
   @media (min-width:880px) and (max-width:1000px){
     .facts{min-width:250px}
   }
+
+  /* ── 2026 위생교육 바로가기 ──────────────────── */
+  .hyg{
+    margin-top:26px;
+    padding:17px 16px 15px;
+    border:1px solid var(--line);
+    border-radius:18px;
+    background:var(--paper);
+    box-shadow:var(--shadow-soft);
+  }
+  .hyg-eye{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    font-size:9px;
+    font-weight:600;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--accent);
+    white-space:nowrap;
+  }
+  .hyg-eye .rule{flex:1 1 auto;height:1px;min-width:10px;background:currentColor;opacity:.3}
+  .hyg-title{
+    margin-top:9px;
+    font-size:15.5px;
+    font-weight:700;
+    line-height:1.35;
+    letter-spacing:-.005em;
+    color:var(--ink);
+    word-break:keep-all;
+  }
+  .hyg-sub{
+    margin-top:6px;
+    font-size:11.5px;
+    line-height:1.5;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  .hyg-sub b{color:var(--accent);font-weight:600}
+  .hyg-list{margin-top:13px;display:flex;flex-direction:column;gap:7px}
+  .hyg-list li{display:flex;min-width:0}
+  .hyg-link{
+    flex:1 1 auto;
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 14px;
+    align-items:center;
+    gap:10px;
+    padding:11px 12px;
+    border-radius:12px;
+    border:1px solid var(--line-2);
+    background:var(--lav);
+    text-decoration:none;
+    transition:border-color .16s ease, background .16s ease, transform .12s ease;
+  }
+  .hyg-link:hover{border-color:var(--lav-2);background:var(--chip)}
+  .hyg-link:active{transform:scale(.995)}
+  .hyg-b{min-width:0;display:block}
+  .hyg-t{
+    display:block;
+    font-size:13.5px;
+    font-weight:650;
+    line-height:1.32;
+    color:var(--ink);
+    word-break:keep-all;
+  }
+  .hyg-s{
+    display:block;
+    margin-top:4px;
+    font-size:11.5px;
+    line-height:1.45;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  .hyg-d{
+    display:block;
+    margin-top:5px;
+    font-size:11px;
+    font-weight:600;
+    line-height:1.4;
+    color:var(--accent);
+    word-break:keep-all;
+  }
+  .hyg-note{
+    margin-top:11px;
+    padding-top:10px;
+    border-top:1px solid var(--line-2);
+    font-size:10.5px;
+    line-height:1.55;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  @media (min-width:880px){
+    .hyg{margin-top:30px;padding:21px 22px 19px;border-radius:20px}
+    .hyg-title{font-size:17px}
+    .hyg-sub{font-size:12px}
+    .hyg-list{
+      margin-top:15px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:9px;
+    }
+    .hyg-link{padding:13px 14px}
+    .hyg-t{font-size:14px}
+    .hyg-s{font-size:11.5px}
+  }
+
 </style>
 </head>
 <body>
@@ -617,6 +723,52 @@
       <li><b>03</b><span>오프라인</span></li>
     </ul>
   </header>
+
+  <section class="hyg" aria-labelledby="hygTitle">
+    <p class="hyg-eye"><span class="t">2026 Sanitary Training</span><span class="rule" aria-hidden="true"></span></p>
+    <h2 class="hyg-title" id="hygTitle">2026 미용업 공중위생교육 바로가기</h2>
+    <p class="hyg-sub"><b>12월 31일까지 연 1회 의무 이수</b> · 영업신고 업종 확인</p>
+    <ul class="hyg-list">
+      <li>
+        <a class="hyg-link" href="https://edu.kmakeup.or.kr/">
+          <span class="hyg-b">
+            <span class="hyg-t">메이크업·속눈썹</span>
+            <span class="hyg-s">한국메이크업미용사회 · 화장·분장 / 종합미용업</span>
+            <span class="hyg-d">2026 속눈썹 과정 · 12/31 18:30 마감</span>
+          </span>
+          <span class="chev" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="hyg-link" href="http://kocea.sanitary.or.kr/">
+          <span class="hyg-b">
+            <span class="hyg-t">피부미용업</span>
+            <span class="hyg-s">한국피부미용사회중앙회</span>
+          </span>
+          <span class="chev" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="hyg-link" href="https://aihair.co.kr/">
+          <span class="hyg-b">
+            <span class="hyg-t">일반(헤어)·피부·네일·종합</span>
+            <span class="hyg-s">대한미용사회중앙회</span>
+          </span>
+          <span class="chev" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="hyg-link" href="https://www.knail.org/lms">
+          <span class="hyg-b">
+            <span class="hyg-t">네일미용업</span>
+            <span class="hyg-s">대한네일미용사회</span>
+          </span>
+          <span class="chev" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span>
+        </a>
+      </li>
+    </ul>
+    <p class="hyg-note">영업신고증의 업종과 같은 기관에서 이수하시면 됩니다. 기관 홈페이지에서 교육 등록·수강 후 수료증을 출력할 수 있습니다.</p>
+  </section>
 
   <nav class="filters" aria-label="일정 필터">
     <div class="tabs" role="tablist" aria-label="월 선택">
