@@ -705,14 +705,32 @@ body[data-tab="academy"] .main{
             </div>
           </section>
 
-          <!-- Q2 : Q1 경력에 따라 입문·초보(beginner) / 현업 원장님(experienced) / 강사·교육 준비(instructor) 3분기 -->
+          <!-- Q2 : Q1 경력에 따라 입문·창업 준비(entry) / 1년 미만 초보(junior) / 현업 원장님(experienced) / 강사·교육 준비(instructor) 4분기 -->
           <section class="q-step" data-step="2" hidden>
             <p class="q-kicker">Q2 · Concern</p>
             <h3 class="q-title">가장 해결하고 싶은 고민은?</h3>
             <p class="q-hint" id="q2Hint">지금 현장에서 제일 막히는 지점을 골라 주세요.</p>
-            <div class="opts q2-group" data-q2-branch="beginner" hidden>
+            <div class="opts q2-group" data-q2-branch="entry" hidden>
+              <button type="button" class="opt" data-q="2" data-v="n1">
+                <span class="opt-t">아예 처음이라 어디서부터 배워야 할지 막막해요</span>
+                <span class="opt-s">기초 이론부터 롯드·와인딩 첫 시작</span>
+              </button>
+              <button type="button" class="opt" data-q="2" data-v="n2">
+                <span class="opt-t">수강 후 바로 샵 오픈·실전 시술이 가능할지 걱정돼요</span>
+                <span class="opt-s">창업 실전 루틴과 재료·공간 세팅</span>
+              </button>
+              <button type="button" class="opt" data-q="2" data-v="n3">
+                <span class="opt-t">잘못 배워서 재수강할까 봐 첫 아카데미 선택이 중요해요</span>
+                <span class="opt-s">감이 아닌 원리 기반 첫 커리큘럼</span>
+              </button>
+              <button type="button" class="opt" data-q="2" data-v="n4">
+                <span class="opt-t">시술뿐 아니라 고객 상담·마케팅까지 같이 배우고 싶어요</span>
+                <span class="opt-s">창업 후 첫 고객 유입과 응대</span>
+              </button>
+            </div>
+            <div class="opts q2-group" data-q2-branch="junior" hidden>
               <button type="button" class="opt" data-q="2" data-v="b1">
-                <span class="opt-t">롯드 선정·와인딩 손동작이 감이 안 와요</span>
+                <span class="opt-t">롯드 선정·와인딩 손동작이 아직 감이 안 와요</span>
                 <span class="opt-s">기초 롯드학과 텐션·고정 루틴</span>
               </button>
               <button type="button" class="opt" data-q="2" data-v="b2">
@@ -724,8 +742,8 @@ body[data-tab="academy"] .main{
                 <span class="opt-s">풀림 없는 2제·마무리 기준</span>
               </button>
               <button type="button" class="opt" data-q="2" data-v="b4">
-                <span class="opt-t">수강 후 바로 창업·고객 상담까지 막막해요</span>
-                <span class="opt-s">실전 시술 루틴과 샵 세팅</span>
+                <span class="opt-t">배운 대로 했는데 눈매마다 결과가 들쭉날쭉해요</span>
+                <span class="opt-s">눈매별 보완과 실전 피드백</span>
               </button>
             </div>
             <div class="opts q2-group" data-q2-branch="experienced" hidden>
@@ -1207,11 +1225,16 @@ body[data-tab="academy"] .main{
   var W = {
     '1': { '1': {startup:3, oneday:1}, '2': {oneday:3, retake:1}, '3': {retake:3, instructor:1, ai:1}, '4': {instructor:3, ai:2} },
     '2': {
-      // 초보자 분기 (Q1 = 입문·창업 준비 / 1년 미만 초보)
-      'b1': {oneday:3, startup:2},      // 롯드 선정·와인딩
-      'b2': {oneday:3, startup:1, retake:1}, // 연화 타이밍·펌제 선택
+      // 입문·창업 준비 분기 (Q1 = 입문 · 창업 준비) — 첫 시작·오픈 준비 중심
+      'n1': {startup:3, oneday:2},      // 처음이라 어디서부터 배울지 막막
+      'n2': {startup:4, oneday:1},      // 수강 후 샵 오픈·실전 시술 가능 여부
+      'n3': {startup:3, retake:2},      // 첫 아카데미 선택·재수강 우려
+      'n4': {startup:4},                // 고객 상담·마케팅까지
+      // 1년 미만 초보 분기 (Q1 = 1년 미만 초보) — 시술 숙련·교정 중심
+      'b1': {oneday:3, retake:2},       // 롯드 선정·와인딩 손동작
+      'b2': {oneday:3, retake:1},       // 연화 타이밍·펌제 선택
       'b3': {retake:3, oneday:2},       // 시술 시간·컬 유지력
-      'b4': {startup:3, oneday:1},      // 창업·고객 상담
+      'b4': {oneday:3, retake:2},       // 눈매마다 결과가 들쭉날쭉
       // 현업 원장님 분기 (Q1 = 1년 이상 현업 원장님) — 현업 시술 중심
       'e1': {retake:3, oneday:2, instructor:1}, // 까다로운 눈매·처진 눈·모근 교정
       'e2': {retake:3, oneday:1, instructor:1}, // 언더펌·듀얼 객단가
@@ -1304,13 +1327,15 @@ body[data-tab="academy"] .main{
   var quizEl = $('#quiz');
 
   var Q2_HINT = {
-    beginner: '배우는 단계에서 가장 자주 막히는 지점을 골라 주세요.',
+    entry: '처음 시작·창업 준비 단계에서 가장 걱정되는 지점을 골라 주세요.',
+    junior: '초보 시술 단계에서 가장 자주 막히는 지점을 골라 주세요.',
     experienced: '현업 원장님 단계에서 결과를 더 끌어올리려고 막히는 지점을 골라 주세요.',
     instructor: '강의·교육으로 옮기는 단계에서 막히는 지점을 골라 주세요.'
   };
 
   function q2Branch(){
-    if(state['1'] === '1' || state['1'] === '2') return 'beginner';
+    if(state['1'] === '1') return 'entry';
+    if(state['1'] === '2') return 'junior';
     if(state['1'] === '3') return 'experienced';
     if(state['1'] === '4') return 'instructor';
     return null;
