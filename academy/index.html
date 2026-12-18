@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF8FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16131A" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="파피뷰티 아카데미">
+<meta name="format-detection" content="telephone=yes">
+<title>파피뷰티 아카데미 | 30초 맞춤 과정 진단 · 눈매·모질 시술 체크 · 강사반</title>
+<link rel="canonical" href="https://poppybeautyacademy.github.io/academy/">
+<meta name="description" content="대구 동구 속눈썹펌 전문샵 & 전국구 아카데미 파피뷰티. 4문항 맞춤 과정 진단, 눈매·모질 시술 체크 툴, 눈매학·롯드학·펌제학·모발학과 특허등록 무롯드 기술, 강사반 & AI 교육자료 클래스 안내.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://poppybeautyacademy.github.io/academy/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="파피뷰티 | POPPY BEAUTY">
+<meta property="og:title" content="파피뷰티 아카데미 | 30초 맞춤 과정 진단 · 강사반 & AI">
+<meta property="og:description" content="4문항으로 맞는 과정을 찾고, 눈매·모질 시술 체크로 롯드 방향을 잡고, 강사반 &amp; AI 교육자료 클래스까지.">
+<meta property="og:image" content="https://poppybeautyacademy.github.io/academy/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Poppybeauty 강사반 CLASS — 나의 전문성 × AI, 나만의 교육 자료 만들기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="파피뷰티 아카데미 | 30초 맞춤 과정 진단 · 강사반 &amp; AI">
+<meta name="twitter:description" content="4문항 맞춤 과정 진단 · 눈매·모질 시술 체크 · 특허등록 무롯드 기술 · 강사반 &amp; AI 교육자료 클래스">
+<meta name="twitter:image" content="https://poppybeautyacademy.github.io/academy/assets/og-cover.png">
+<link rel="icon" href="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23241E28'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' fill='%23C9BED1' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+/* ============ tokens ============ */
+:root{
+  --lav:#C9BED1;
+  --lav-2:#DCD3E4;
+  --accent:#8B6FA8;
+  --accent-ink:#6E5386;
+  --accent-2:#755E85;
+
+  --outer:#EFEAF3;
+  --shell:#FFFFFF;
+  --bg:#FAF8FB;
+  --card:#FFFFFF;
+  --card-2:#F6F2F8;
+  --fg:#241E28;
+  --fg-2:#3A3141;
+  --muted:#6E6478;
+  --line:rgba(36,30,40,.13);
+  --line-soft:rgba(36,30,40,.075);
+  --accent-soft:#F0EAF5;
+  --bar:rgba(255,255,255,.86);
+  --btn:#241E28;
+  --btn-fg:#FAF8FB;
+  --shadow:0 24px 60px -36px rgba(36,30,40,.45);
+  --shadow-soft:0 14px 34px -22px rgba(36,30,40,.45);
+  --tab-h:62px;
+  --wrap:760px;
+  --sans:-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Times New Roman",'Apple SD Gothic Neo',serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --lav:#C9BED1;
+    --lav-2:#3A3244;
+    --accent:#C9BED1;
+    --accent-ink:#DCD3E4;
+    --accent-2:#B9A9C6;
+
+    --outer:#100E13;
+    --shell:#16131A;
+    --bg:#16131A;
+    --card:#1F1A24;
+    --card-2:#251F2B;
+    --fg:#F3EFF5;
+    --fg-2:#E3DBE9;
+    --muted:rgba(233,224,240,.66);
+    --line:rgba(233,224,240,.16);
+    --line-soft:rgba(233,224,240,.09);
+    --accent-soft:#2A2331;
+    --bar:rgba(22,19,26,.86);
+    --btn:#C9BED1;
+    --btn-fg:#241E28;
+    --shadow:0 24px 60px -36px rgba(0,0,0,.9);
+    --shadow-soft:0 14px 34px -22px rgba(0,0,0,.9);
+  }
+}
+
+/* ============ base ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--outer);
+  color:var(--fg);
+  font-family:var(--sans);
+  font-size:15px;
+  line-height:1.62;
+  letter-spacing:-.01em;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,figcaption{margin:0}
+ul,ol{padding:0;list-style:none}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+}
+
+/* ============ app shell ============ */
+.app{
+  position:relative;
+  max-width:var(--wrap);
+  margin:0 auto;
+  min-height:100vh;
+  min-height:100dvh;
+  background:var(--bg);
+  box-shadow:0 0 0 1px var(--line-soft);
+}
+@media (min-width:821px){
+  .app{box-shadow:0 40px 120px -60px rgba(36,30,40,.55),0 0 0 1px var(--line-soft)}
+}
+.main{
+  padding:0 0 calc(var(--tab-h) + 22px + env(safe-area-inset-bottom));
+}
+body[data-tab="academy"] .main{
+  padding-bottom:calc(var(--tab-h) + 74px + env(safe-area-inset-bottom));
+}
+
+/* ============ topbar ============ */
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:40;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:11px 18px;
+  background:var(--bar);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);
+  backdrop-filter:saturate(160%) blur(14px);
+  border-bottom:1px solid var(--line-soft);
+}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.brand-mark{
+  flex:none;
+  width:28px;height:28px;border-radius:9px;
+  display:grid;place-items:center;
+  background:var(--btn);
+  color:var(--btn-fg);
+  font-family:var(--serif);
+  font-size:16px;line-height:1;
+  letter-spacing:0;
+}
+.brand-txt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.brand-txt b{font-size:11.5px;letter-spacing:.16em;font-weight:600;text-transform:uppercase}
+.brand-txt span{font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+.top-tel{
+  flex:none;
+  display:inline-flex;align-items:center;gap:6px;
+  height:34px;padding:0 12px;
+  border:1px solid var(--line);
+  border-radius:99px;
+  font-size:12.5px;font-weight:600;
+  letter-spacing:.01em;
+  background:var(--card);
+  transition:transform .18s ease, border-color .18s ease;
+}
+.top-tel svg{width:14px;height:14px}
+.top-tel:active{transform:scale(.97)}
+
+/* ============ panels ============ */
+.panel{padding:0 0 8px}
+.panel[hidden]{display:none}
+.panel.is-active{animation:panelIn .34s cubic-bezier(.22,.7,.3,1) both}
+@keyframes panelIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .panel.is-active{animation:none}
+}
+
+.wrap{padding:0 18px}
+@media (min-width:640px){.wrap{padding:0 26px}}
+
+/* ============ hero ============ */
+.hero{padding:26px 0 20px}
+.eyebrow{
+  font-family:var(--serif);
+  font-size:10.5px;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--accent-ink);
+  margin-bottom:9px;
+}
+.hero h1{
+  font-size:clamp(1.5rem,6.2vw,2.05rem);
+  line-height:1.24;
+  letter-spacing:-.035em;
+  font-weight:700;
+}
+.hero-sub{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.66;max-width:38em}
+.hero-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:5px 10px;
+  border-radius:99px;
+  background:var(--accent-soft);
+  color:var(--accent-ink);
+  font-size:11.5px;font-weight:600;letter-spacing:.01em;
+  white-space:nowrap;
+}
+.chip.plain{background:transparent;border:1px solid var(--line);color:var(--muted)}
+
+/* ============ cards ============ */
+.card{
+  background:var(--card);
+  border:1px solid var(--line-soft);
+  border-radius:20px;
+  box-shadow:var(--shadow-soft);
+}
+.pad{padding:20px 18px}
+@media (min-width:640px){.pad{padding:24px 24px}}
+
+/* ============ quiz ============ */
+.quiz{padding:18px 16px 16px}
+@media (min-width:640px){.quiz{padding:24px 24px 22px}}
+.quiz-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.bar{flex:1;height:4px;border-radius:99px;background:var(--accent-soft);overflow:hidden}
+.bar > i{
+  display:block;height:100%;width:0;border-radius:99px;
+  background:linear-gradient(90deg,var(--lav),var(--accent));
+  transition:width .42s cubic-bezier(.22,.7,.3,1);
+}
+.quiz-count{
+  font-family:var(--serif);font-size:12px;letter-spacing:.08em;color:var(--muted);
+  font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.q-step{animation:qIn .32s cubic-bezier(.22,.7,.3,1) both}
+.q-step[hidden]{display:none}
+@keyframes qIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.q-step{animation:none}}
+.q-kicker{
+  font-family:var(--serif);font-size:11px;letter-spacing:.2em;color:var(--accent-ink);
+  text-transform:uppercase;margin-bottom:6px;
+}
+.q-title{font-size:clamp(1.06rem,4.4vw,1.24rem);line-height:1.4;letter-spacing:-.025em;font-weight:700}
+.q-hint{font-size:12.5px;color:var(--muted);margin-top:5px}
+.opts{display:grid;gap:8px;margin-top:16px}
+.opt{
+  display:flex;flex-direction:column;gap:2px;
+  width:100%;text-align:left;
+  padding:13px 14px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--card);
+  transition:border-color .18s ease, background .18s ease, transform .18s ease;
+}
+.opt:hover{border-color:var(--accent)}
+.opt:active{transform:scale(.99)}
+.opt-t{font-size:14px;font-weight:650;letter-spacing:-.015em;line-height:1.45}
+.opt-s{font-size:12px;color:var(--muted);line-height:1.5}
+.opt[aria-pressed="true"]{
+  border-color:var(--accent);
+  background:var(--accent-soft);
+}
+.opt[aria-pressed="true"] .opt-t::after{
+  content:"✓";margin-left:6px;color:var(--accent-ink);font-weight:700;
+}
+.quiz-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}
+.linkbtn{
+  font-size:12.5px;font-weight:600;color:var(--muted);
+  padding:6px 2px;border-bottom:1px solid transparent;
+}
+.linkbtn:hover{color:var(--fg)}
+.linkbtn[hidden]{display:none}
+.quiz-note{margin-top:14px;font-size:11.5px;color:var(--muted);line-height:1.55}
+
+/* ============ result ============ */
+.result{margin-top:16px}
+.result[hidden]{display:none}
+.result.is-on{animation:panelIn .4s cubic-bezier(.22,.7,.3,1) both}
+.result-head{
+  position:relative;
+  padding:20px 18px;
+  border-radius:20px;
+  background:
+    radial-gradient(120% 140% at 100% 0%, rgba(139,111,168,.20), transparent 62%),
+    var(--accent-soft);
+  border:1px solid var(--line-soft);
+  overflow:hidden;
+}
+@media (min-width:640px){.result-head{padding:24px}}
+.result-eyebrow{font-family:var(--serif);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink)}
+.result-name{
+  margin-top:7px;
+  font-size:clamp(1.3rem,5.4vw,1.62rem);
+  line-height:1.3;letter-spacing:-.035em;font-weight:750;
+}
+.result-en{font-family:var(--serif);font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:4px}
+.result-why{margin-top:12px;font-size:13.5px;line-height:1.7;color:var(--fg-2)}
+.result-body{margin-top:10px;padding:20px 18px}
+@media (min-width:640px){.result-body{padding:24px}}
+.block-title{
+  display:flex;align-items:center;gap:8px;
+  font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--accent-ink);margin-bottom:10px;
+}
+.block-title::before{content:"";width:14px;height:1px;background:var(--accent);flex:none}
+.points{display:grid;gap:9px}
+.points li{
+  position:relative;padding-left:22px;font-size:13.5px;line-height:1.62;
+}
+.points li::before{
+  content:"";position:absolute;left:4px;top:9px;
+  width:6px;height:6px;border-radius:50%;
+  background:var(--accent);opacity:.75;
+}
+.fmt{
+  margin-top:16px;padding:13px 14px;
+  border-radius:13px;background:var(--card-2);
+  border:1px solid var(--line-soft);
+}
+.fmt b{display:block;font-size:12.5px;letter-spacing:.01em;margin-bottom:3px}
+.fmt p{font-size:12.5px;color:var(--muted);line-height:1.6}
+.also{
+  margin-top:12px;font-size:12.5px;color:var(--muted);
+  display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;
+}
+.also strong{color:var(--fg);font-weight:600}
+.cta-row{display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}
+@media (min-width:520px){
+  .cta-row{grid-template-columns:1fr 1fr}
+  .cta-row .btn.full{grid-column:1 / -1}
+}
+.cta-row .btn{width:100%;min-width:0}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  min-height:46px;padding:0 18px;
+  border-radius:13px;
+  background:var(--btn);color:var(--btn-fg);
+  font-size:14px;font-weight:650;letter-spacing:-.01em;
+  box-shadow:var(--shadow-soft);
+  transition:transform .18s ease, opacity .18s ease;
+  text-align:center;
+}
+.btn:hover{opacity:.92}
+.btn:active{transform:scale(.985)}
+.btn.ghost{
+  background:transparent;color:var(--fg);
+  border:1px solid var(--line);box-shadow:none;
+}
+.btn.ghost:hover{border-color:var(--accent);opacity:1}
+.btn.grow{flex:1 1 160px}
+.btn svg{width:15px;height:15px;flex:none}
+.btn.sm{min-height:40px;font-size:13px;padding:0 14px;border-radius:11px}
+
+/* ============ check tool ============ */
+.group{margin-top:18px}
+.group:first-of-type{margin-top:0}
+.g-label{display:flex;align-items:baseline;gap:8px;margin-bottom:9px}
+.g-num{
+  font-family:var(--serif);font-size:11px;letter-spacing:.1em;
+  color:var(--accent-ink);
+}
+.g-name{font-size:13.5px;font-weight:700;letter-spacing:-.02em}
+.seg{display:flex;flex-wrap:wrap;gap:7px}
+.seg button{
+  padding:9px 13px;
+  border:1px solid var(--line);
+  border-radius:99px;
+  font-size:12.8px;font-weight:600;
+  background:var(--card);
+  color:var(--fg-2);
+  transition:border-color .16s ease,background .16s ease,color .16s ease,transform .16s ease;
+}
+.seg button:hover{border-color:var(--accent)}
+.seg button:active{transform:scale(.98)}
+.seg button[aria-pressed="true"]{
+  background:var(--accent-soft);
+  border-color:var(--accent);
+  color:var(--accent-ink);
+}
+.tool-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}
+.tool-progress{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+.check-empty{
+  margin-top:16px;padding:20px 18px;
+  border:1px dashed var(--line);
+  border-radius:16px;
+  text-align:center;color:var(--muted);font-size:13px;line-height:1.6;
+}
+.check-result{margin-top:16px}
+.check-result[hidden]{display:none}
+.check-result.is-on{animation:panelIn .4s cubic-bezier(.22,.7,.3,1) both}
+.cr-head{padding:18px;border-radius:18px;background:var(--accent-soft);border:1px solid var(--line-soft)}
+@media (min-width:640px){.cr-head{padding:22px}}
+.cr-title{font-size:clamp(1.1rem,4.4vw,1.3rem);font-weight:750;letter-spacing:-.03em;line-height:1.35}
+.cr-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.cr-sec{padding:16px 18px;border-top:1px solid var(--line-soft)}
+.cr-sec:first-of-type{border-top:0}
+.cr-sec h4{
+  font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--accent-ink);margin-bottom:8px;
+}
+.cr-sec ul{display:grid;gap:7px}
+.cr-sec li{position:relative;padding-left:16px;font-size:13.3px;line-height:1.65;color:var(--fg-2)}
+.cr-sec li::before{content:"";position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.7}
+.cr-note{padding:0 18px 16px;font-size:11.5px;color:var(--muted);line-height:1.55}
+
+/* conversion banner */
+.convert{
+  margin-top:18px;
+  padding:22px 18px;
+  border-radius:20px;
+  background:linear-gradient(160deg,#2A2331,#1B1620 72%);
+  color:#F6F2F8;
+  position:relative;
+  overflow:hidden;
+}
+@media (min-width:640px){.convert{padding:26px 24px}}
+.convert::after{
+  content:"";
+  position:absolute;right:-60px;top:-60px;width:180px;height:180px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(201,190,209,.28),transparent 68%);
+  pointer-events:none;
+}
+.convert p{
+  position:relative;
+  font-size:14.2px;line-height:1.68;
+  color:rgba(248,245,250,.95);
+}
+.convert p strong{color:#fff;font-weight:650}
+.convert .cta-row{position:relative}
+.convert .btn{background:#F6F2F8;color:#241E28}
+.convert .btn.ghost{background:transparent;color:#F6F2F8;border-color:rgba(246,242,248,.34)}
+
+/* ============ academy ============ */
+.acad-hero{padding:24px 0 6px}
+.acad-grid{display:grid;gap:18px;margin-top:18px}
+@media (min-width:720px){
+  .acad-hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center}
+  .acad-grid{grid-template-columns:1fr 1fr}
+}
+.poster{
+  border-radius:18px;
+  overflow:hidden;
+  border:1px solid var(--line-soft);
+  box-shadow:var(--shadow);
+  background:var(--card-2);
+}
+.poster img{width:100%;aspect-ratio:1122/1402;object-fit:cover;object-position:50% 22%}
+.poster-cap{
+  padding:10px 14px 12px;font-size:11.5px;color:var(--muted);line-height:1.5;
+  border-top:1px solid var(--line-soft);
+}
+.sec{margin-top:26px}
+.sec-head{margin-bottom:12px}
+.sec-kicker{font-family:var(--serif);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink)}
+.sec h2{font-size:clamp(1.14rem,4.6vw,1.36rem);letter-spacing:-.03em;line-height:1.34;font-weight:750;margin-top:5px}
+.sec-sub{font-size:12.8px;color:var(--muted);margin-top:6px;line-height:1.6;max-width:42em}
+
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.area{
+  padding:14px 13px;
+  border-radius:15px;
+  background:var(--card);
+  border:1px solid var(--line-soft);
+}
+.area b{display:block;font-size:13.5px;letter-spacing:-.02em}
+.area span{display:block;font-size:11.5px;color:var(--muted);line-height:1.55;margin-top:4px}
+.area em{
+  display:block;font-family:var(--serif);font-style:normal;
+  font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:5px;
+}
+
+.patent{
+  margin-top:10px;
+  display:flex;gap:13px;align-items:flex-start;
+  padding:16px;
+  border-radius:16px;
+  background:linear-gradient(150deg,var(--accent-soft),var(--card) 78%);
+  border:1px solid var(--line-soft);
+}
+.patent svg{width:22px;height:22px;flex:none;color:var(--accent-ink);margin-top:2px}
+.patent b{display:block;font-size:13.5px;letter-spacing:-.02em}
+.patent p{font-size:12.3px;color:var(--muted);line-height:1.6;margin-top:3px}
+
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+.gallery figure{
+  border-radius:13px;overflow:hidden;background:var(--card-2);border:1px solid var(--line-soft);
+}
+.gallery figure.wide{grid-column:1 / -1}
+.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.gallery figure.wide img{aspect-ratio:900/1125;object-fit:cover}
+.gallery figcaption{padding:7px 9px 8px;font-size:10.5px;color:var(--muted);line-height:1.45}
+
+.lineup{display:grid;gap:9px;margin-top:12px}
+@media (min-width:640px){.lineup{grid-template-columns:1fr 1fr}}
+.cls{
+  position:relative;
+  padding:16px;
+  border-radius:16px;
+  background:var(--card);
+  border:1px solid var(--line-soft);
+  transition:border-color .2s ease, transform .2s ease;
+}
+.cls:hover{border-color:var(--accent)}
+.cls-en{font-family:var(--serif);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.cls h3{font-size:14.5px;letter-spacing:-.025em;margin-top:5px;font-weight:700}
+.cls p{font-size:12.3px;color:var(--muted);line-height:1.6;margin-top:5px}
+.cls-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.cls-tags span{
+  font-size:10.5px;padding:3px 8px;border-radius:99px;
+  background:var(--accent-soft);color:var(--accent-ink);font-weight:600;
+}
+
+.faq{margin-top:12px;border-top:1px solid var(--line-soft)}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq summary{
+  position:relative;
+  display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+  padding:15px 2px;
+  font-size:13.5px;font-weight:650;letter-spacing:-.02em;
+  cursor:pointer;list-style:none;
+  line-height:1.5;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"";
+  flex:none;width:9px;height:9px;margin-top:6px;margin-right:4px;
+  border-right:1.6px solid var(--accent);border-bottom:1.6px solid var(--accent);
+  transform:rotate(45deg);
+  transition:transform .24s ease;
+}
+.faq details[open] summary::after{transform:rotate(-135deg);margin-top:9px}
+.faq .a{padding:0 22px 15px 2px;font-size:12.8px;color:var(--muted);line-height:1.72}
+.faq .a a{color:var(--accent-ink);font-weight:600;border-bottom:1px solid var(--line);white-space:nowrap}
+
+.final-cta{
+  margin-top:26px;
+  padding:24px 18px;
+  border-radius:20px;
+  background:linear-gradient(165deg,#2A2331,#1B1620 70%);
+  color:#F6F2F8;
+  box-shadow:var(--shadow);
+}
+@media (min-width:640px){.final-cta{padding:28px 26px}}
+.final-cta .eyebrow{color:rgba(220,211,228,.72)}
+.final-cta h2{font-size:clamp(1.16rem,4.8vw,1.44rem);letter-spacing:-.03em;line-height:1.34;font-weight:750}
+.final-cta p{font-size:12.8px;line-height:1.7;color:rgba(246,242,248,.78);margin-top:9px}
+.final-cta .btn{background:#F6F2F8;color:#241E28;box-shadow:none}
+.final-cta .btn.ghost{background:transparent;color:#F6F2F8;border-color:rgba(246,242,248,.34)}
+.final-links{
+  display:flex;flex-wrap:wrap;gap:14px;
+  margin-top:16px;padding-top:14px;
+  border-top:1px solid rgba(246,242,248,.16);
+}
+.final-links a{
+  font-size:11.5px;color:rgba(246,242,248,.8);
+  border-bottom:1px solid rgba(246,242,248,.28);
+  padding-bottom:1px;
+}
+
+.foot{padding:20px 18px 6px;color:var(--muted);font-size:11px;line-height:1.7}
+.foot b{color:var(--fg);font-weight:600;letter-spacing:.06em}
+.foot-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:7px}
+.foot-links a{border-bottom:1px solid var(--line)}
+
+/* ============ tabbar ============ */
+.tabbar{
+  position:fixed;
+  left:50%;
+  bottom:0;
+  transform:translateX(-50%);
+  z-index:60;
+  width:100%;
+  max-width:var(--wrap);
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  align-items:stretch;
+  height:calc(var(--tab-h) + env(safe-area-inset-bottom));
+  padding-bottom:env(safe-area-inset-bottom);
+  background:var(--bar);
+  -webkit-backdrop-filter:saturate(170%) blur(16px);
+  backdrop-filter:saturate(170%) blur(16px);
+  border-top:1px solid var(--line-soft);
+}
+.tabbtn{
+  position:relative;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  padding:8px 4px 7px;
+  color:var(--muted);
+  font-size:10.5px;font-weight:600;letter-spacing:-.01em;
+  transition:color .2s ease;
+  min-width:0;
+}
+.tabbtn svg{width:21px;height:21px;transition:transform .22s cubic-bezier(.22,.7,.3,1)}
+.tabbtn span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.tabbtn::before{
+  content:"";
+  position:absolute;top:0;left:50%;
+  width:26px;height:2px;border-radius:0 0 3px 3px;
+  background:var(--accent);
+  transform:translateX(-50%) scaleX(0);
+  transform-origin:50% 0;
+  transition:transform .26s cubic-bezier(.22,.7,.3,1);
+}
+.tabbtn.is-on{color:var(--fg)}
+.tabbtn.is-on::before{transform:translateX(-50%) scaleX(1)}
+.tabbtn.is-on svg{transform:translateY(-1px)}
+
+/* cta dock (academy tab only) */
+.dock{
+  position:fixed;
+  left:50%;
+  bottom:calc(var(--tab-h) + env(safe-area-inset-bottom));
+  transform:translateX(-50%);
+  z-index:55;
+  width:100%;
+  max-width:var(--wrap);
+  padding:9px 14px 10px;
+  background:var(--bar);
+  -webkit-backdrop-filter:saturate(170%) blur(16px);
+  backdrop-filter:saturate(170%) blur(16px);
+  border-top:1px solid var(--line-soft);
+  display:flex;gap:7px;
+}
+.dock[hidden]{display:none}
+.dock .btn{flex:1 1 0;min-width:0;font-size:13px;padding:0 10px;white-space:nowrap}
+.dock .btn.wide{flex:1.15 1 0}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- ===== topbar ===== -->
+  <header class="topbar">
+    <a class="brand" href="https://poppybeautyacademy.github.io/">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span class="brand-txt">
+        <b>Poppy Beauty</b>
+        <span>파피뷰티 아카데미</span>
+      </span>
+    </a>
+    <a class="top-tel" href="tel:010-7682-6287" aria-label="파피뷰티 전화 문의 010-7682-6287">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h2.2l1.4 3.6-1.8 1.4a12 12 0 0 0 6.7 6.7l1.4-1.8 3.6 1.4v2.2a3 3 0 0 1-3.3 3A16.5 16.5 0 0 1 3.5 6.8a3 3 0 0 1 3-3.3Z"/></svg>
+      <span>전화</span>
+    </a>
+  </header>
+
+  <main class="main">
+
+    <!-- ================= TAB 1 : 진단 ================= -->
+    <section class="panel" id="panel-diagnosis" role="tabpanel" aria-labelledby="tab-diagnosis" tabindex="-1" aria-live="off">
+      <div class="wrap">
+        <div class="hero">
+          <p class="eyebrow">Fit Diagnosis</p>
+          <h1>30초 맞춤 과정 진단</h1>
+          <p class="hero-sub">네 문항이면 충분합니다. 지금 경력과 가장 큰 고민, 원하는 수업 형태를 고르면 어떤 과정부터 들어야 하는지 정리해 드립니다.</p>
+          <div class="hero-meta">
+            <span class="chip">4문항</span>
+            <span class="chip">약 30초</span>
+            <span class="chip plain">답변은 저장되지 않습니다</span>
+          </div>
+        </div>
+
+        <div class="card quiz" id="quiz">
+          <div class="quiz-head">
+            <div class="bar" role="progressbar" aria-label="진단 진행률" aria-valuemin="0" aria-valuemax="4" aria-valuenow="1" id="quizBarWrap"><i id="quizBar"></i></div>
+            <span class="quiz-count" id="quizCount">1 / 4</span>
+          </div>
+
+          <!-- Q1 -->
+          <section class="q-step" data-step="1">
+            <p class="q-kicker">Q1 · Career</p>
+            <h3 class="q-title">현재 경력은 어떻게 되나요?</h3>
+            <p class="q-hint">가장 가까운 하나를 골라 주세요.</p>
+            <div class="opts">
+              <button type="button" class="opt" data-q="1" data-v="1">
+                <span class="opt-t">입문 · 창업 준비</span>
+                <span class="opt-s">펌은 처음, 개인샵 오픈을 준비 중</span>
+              </button>
+              <button type="button" class="opt" data-q="1" data-v="2">
+                <span class="opt-t">1년 미만 초보</span>
+                <span class="opt-s">배우기는 했는데 손이 아직 흔들리는 단계</span>
+              </button>
+              <button type="button" class="opt" data-q="1" data-v="3">
+                <span class="opt-t">1년 이상 현업 원장님</span>
+                <span class="opt-s">샵을 운영하며 시술하고 있음</span>
+              </button>
+              <button type="button" class="opt" data-q="1" data-v="4">
+                <span class="opt-t">강사 · 교육 준비 중</span>
+                <span class="opt-s">가르치는 일을 시작했거나 준비 중</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Q2 -->
+          <section class="q-step" data-step="2" hidden>
+            <p class="q-kicker">Q2 · Concern</p>
+            <h3 class="q-title">가장 해결하고 싶은 고민은?</h3>
+            <p class="q-hint">지금 현장에서 제일 막히는 지점을 골라 주세요.</p>
+            <div class="opts">
+              <button type="button" class="opt" data-q="2" data-v="1">
+                <span class="opt-t">연화 타이밍 · 모질 파악</span>
+                <span class="opt-s">언제 빼야 하는지, 모발이 어디까지 풀렸는지</span>
+              </button>
+              <button type="button" class="opt" data-q="2" data-v="2">
+                <span class="opt-t">롯드 선정 · 눈매별 컬</span>
+                <span class="opt-s">눈매마다 어떤 롯드를 골라야 하는지</span>
+              </button>
+              <button type="button" class="opt" data-q="2" data-v="3">
+                <span class="opt-t">유지력 · 언더펌</span>
+                <span class="opt-s">일주일이면 풀리는 컬, 언더 설계</span>
+              </button>
+              <button type="button" class="opt" data-q="2" data-v="4">
+                <span class="opt-t">나만의 교재 · 교육자료 제작</span>
+                <span class="opt-s">내 시술법을 자료로 남기고 싶음</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Q3 -->
+          <section class="q-step" data-step="3" hidden>
+            <p class="q-kicker">Q3 · Format</p>
+            <h3 class="q-title">원하는 수업 형태는?</h3>
+            <p class="q-hint">지금 상황에서 가장 현실적인 형태를 골라 주세요.</p>
+            <div class="opts">
+              <button type="button" class="opt" data-q="3" data-v="1">
+                <span class="opt-t">1:1 밀착 원데이</span>
+                <span class="opt-s">하루 동안 한 사람의 눈으로 끝까지</span>
+              </button>
+              <button type="button" class="opt" data-q="3" data-v="2">
+                <span class="opt-t">창업 · 기초 마스터</span>
+                <span class="opt-s">원리부터 실전, 오픈 세팅까지</span>
+              </button>
+              <button type="button" class="opt" data-q="3" data-v="3">
+                <span class="opt-t">재수강 교정</span>
+                <span class="opt-s">이미 배웠으니 흔들리는 지점만</span>
+              </button>
+              <button type="button" class="opt" data-q="3" data-v="4">
+                <span class="opt-t">특허기술 강사반 &amp; AI 클래스</span>
+                <span class="opt-s">기술과 교육자료를 함께</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Q4 -->
+          <section class="q-step" data-step="4" hidden>
+            <p class="q-kicker">Q4 · Schedule</p>
+            <h3 class="q-title">희망 수강 지역 · 일정은?</h3>
+            <p class="q-hint">편한 방식을 골라 주세요. 일정은 문의에서 함께 조정합니다.</p>
+            <div class="opts">
+              <button type="button" class="opt" data-q="4" data-v="1">
+                <span class="opt-t">대구 본점 직접 방문</span>
+                <span class="opt-s">대구 동구 · 신기역 근처</span>
+              </button>
+              <button type="button" class="opt" data-q="4" data-v="2">
+                <span class="opt-t">전국 세미나 · 특강</span>
+                <span class="opt-s">내 지역에서 열리는 일정으로</span>
+              </button>
+              <button type="button" class="opt" data-q="4" data-v="3">
+                <span class="opt-t">온라인 · 단톡 연계 우선</span>
+                <span class="opt-s">이론·자료부터 먼저</span>
+              </button>
+            </div>
+          </section>
+
+          <div class="quiz-foot">
+            <button type="button" class="linkbtn" id="quizBack" hidden>← 이전 문항</button>
+            <button type="button" class="linkbtn" id="quizReset" hidden>처음부터</button>
+          </div>
+          <p class="quiz-note">진단 결과는 참고용 안내입니다. 실제 과정 배정은 문의 후 경력과 목표를 확인해 함께 정합니다.</p>
+        </div>
+
+        <!-- result -->
+        <div class="result" id="quizResult" hidden aria-live="polite">
+          <div class="result-head">
+            <p class="result-eyebrow">이 과정을 추천합니다</p>
+            <p class="result-name" id="resName">—</p>
+            <p class="result-en" id="resEn"></p>
+            <p class="result-why" id="resWhy"></p>
+            <div class="cr-tags" id="resTags"></div>
+          </div>
+          <div class="card result-body">
+            <p class="block-title">핵심 배울 내용</p>
+            <ul class="points" id="resPoints"></ul>
+            <div class="fmt">
+              <b id="resFmtTitle">수강 방식</b>
+              <p id="resFmtBody"></p>
+            </div>
+            <p class="also"><span>함께 보면 좋은 과정</span> <strong id="resAlso">—</strong></p>
+            <div class="cta-row">
+              <a class="btn grow full" href="https://naver.me/xLNXRlUr">이 과정으로 수강 문의하기</a>
+              <a class="btn ghost" href="tel:010-7682-6287">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h2.2l1.4 3.6-1.8 1.4a12 12 0 0 0 6.7 6.7l1.4-1.8 3.6 1.4v2.2a3 3 0 0 1-3.3 3A16.5 16.5 0 0 1 3.5 6.8a3 3 0 0 1 3-3.3Z"/></svg>
+                전화 상담
+              </a>
+              <button type="button" class="btn ghost grow" id="quizAgain">다시 진단하기</button>
+            </div>
+          </div>
+        </div>
+
+        <noscript>
+          <div class="card pad" style="margin-top:16px">
+            <p style="font-size:13px;line-height:1.7">진단 퀴즈는 자바스크립트가 켜져 있어야 동작합니다. 아래로 바로 문의하셔도 됩니다.<br>
+            <a href="https://naver.me/xLNXRlUr" style="color:var(--accent-ink);font-weight:600">수강 문의 폼</a> · <a href="tel:010-7682-6287" style="color:var(--accent-ink);font-weight:600">010-7682-6287</a></p>
+          </div>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ================= TAB 2 : 시술 체크 ================= -->
+    <section class="panel" id="panel-check" role="tabpanel" aria-labelledby="tab-check" tabindex="-1" hidden>
+      <div class="wrap">
+        <div class="hero">
+          <p class="eyebrow">Treatment Check</p>
+          <h1>시술 체크 — 눈매 · 모질 미니 툴</h1>
+          <p class="hero-sub">시술 전 30초. 눈매와 모질, 원하는 무드를 고르면 롯드 방향과 연화·전처리에서 먼저 볼 지점을 정리해 드립니다.</p>
+          <div class="hero-meta">
+            <span class="chip">눈매 4</span>
+            <span class="chip">모질 4</span>
+            <span class="chip">무드 3</span>
+          </div>
+        </div>
+
+        <div class="card pad" id="tool">
+          <div class="group">
+            <div class="g-label"><span class="g-num">01</span><span class="g-name">눈매</span></div>
+            <div class="seg" role="group" aria-label="눈매 선택">
+              <button type="button" data-k="eye" data-v="0">무쌍 · 속쌍</button>
+              <button type="button" data-k="eye" data-v="1">겹쌍 · 아웃라인</button>
+              <button type="button" data-k="eye" data-v="2">처진 눈 · 안검하수</button>
+              <button type="button" data-k="eye" data-v="3">돌출 · 함몰 눈매</button>
+            </div>
+          </div>
+          <div class="group">
+            <div class="g-label"><span class="g-num">02</span><span class="g-name">모질 · 상태</span></div>
+            <div class="seg" role="group" aria-label="모질 선택">
+              <button type="button" data-k="hair" data-v="0">굵고 뻣뻣한 직모</button>
+              <button type="button" data-k="hair" data-v="1">얇고 힘없는 연모</button>
+              <button type="button" data-k="hair" data-v="2">손상 · 이전 펌 잔존</button>
+              <button type="button" data-k="hair" data-v="3">역모 · 첩모난생</button>
+            </div>
+          </div>
+          <div class="group">
+            <div class="g-label"><span class="g-num">03</span><span class="g-name">원하는 무드</span></div>
+            <div class="seg" role="group" aria-label="무드 선택">
+              <button type="button" data-k="mood" data-v="0">자연스러운 J~C컬</button>
+              <button type="button" data-k="mood" data-v="1">또렷한 바짝 L/U컬</button>
+              <button type="button" data-k="mood" data-v="2">언더펌 병행</button>
+            </div>
+          </div>
+          <div class="tool-foot">
+            <span class="tool-progress" id="toolProgress">0 / 3 선택</span>
+            <button type="button" class="linkbtn" id="toolReset" hidden>선택 초기화</button>
+          </div>
+        </div>
+
+        <div class="check-empty" id="checkEmpty">세 가지를 모두 고르면 <b>추천 롯드·디자인 방향</b>과 <b>연화·전처리 주의사항</b>이 나옵니다.</div>
+
+        <div class="check-result" id="checkResult" hidden aria-live="polite">
+          <div class="card">
+            <div class="cr-head">
+              <p class="cr-title" id="crTitle">—</p>
+              <div class="cr-tags" id="crTags"></div>
+            </div>
+            <div class="cr-sec">
+              <h4>추천 롯드 · 디자인 방향</h4>
+              <ul id="crRod"></ul>
+            </div>
+            <div class="cr-sec">
+              <h4>연화 · 전처리 주의</h4>
+              <ul id="crCare"></ul>
+            </div>
+            <p class="cr-note">같은 조합이라도 눈두덩 두께, 모근 노출, 모발 길이에 따라 조정이 필요합니다. 실제 판단은 눈으로 확인한 뒤에 정합니다.</p>
+          </div>
+
+          <div class="convert">
+            <p><strong>이 기준을 내 손에 완전히 익히는 눈매학·롯드학·펌제학·특허 무롯드 기술</strong> → 파피뷰티에서 배워보세요</p>
+            <div class="cta-row">
+              <a class="btn grow" href="#diagnosis" data-goto="diagnosis">맞춤 과정 진단 받기</a>
+              <a class="btn ghost grow" href="https://naver.me/xLNXRlUr">수강 문의하기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 3 : 아카데미 ================= -->
+    <section class="panel" id="panel-academy" role="tabpanel" aria-labelledby="tab-academy" tabindex="-1" hidden>
+      <div class="wrap">
+        <div class="acad-hero">
+          <div class="acad-hero-inner">
+            <div>
+              <p class="eyebrow">Instructor Class</p>
+              <h1>강사반 &amp; 아카데미</h1>
+              <p class="hero-sub">눈매학·롯드학·펌제학·모발학 네 영역과 특허등록 무롯드 기술. 내 기술을 교재와 교육자료로 남기는 강사반 &amp; AI 클래스까지 파피뷰티에서 한 번에 정리합니다.</p>
+              <div class="hero-meta">
+                <span class="chip">대구 본점</span>
+                <span class="chip">전국 세미나</span>
+                <span class="chip">온라인 · 단톡 연계</span>
+              </div>
+              <div class="cta-row">
+                <a class="btn grow" href="https://naver.me/xLNXRlUr">수강 문의 폼 바로가기</a>
+                <a class="btn ghost" href="tel:010-7682-6287">010-7682-6287</a>
+              </div>
+            </div>
+            <figure class="poster" style="margin-top:18px">
+              <img src="assets/ai-class-poster.png" width="1122" height="1402" alt="Poppybeauty 강사반 CLASS 포스터 — 나의 전문성 × AI, 나만의 교육 자료 만들기" fetchpriority="high" decoding="async">
+              <figcaption class="poster-cap">Poppybeauty 강사반 CLASS — 나의 전문성 × AI · 나만의 교육 자료 만들기</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <section class="sec">
+          <div class="sec-head">
+            <p class="sec-kicker">Four Pillars</p>
+            <h2>파피뷰티 4대 핵심 영역</h2>
+            <p class="sec-sub">컬 하나를 만들어도 눈매에서 시작해 모발에서 끝납니다. 네 영역을 따로 배우지 않고 한 번에 연결합니다.</p>
+          </div>
+          <div class="areas">
+            <div class="area">
+              <em>Eye</em>
+              <b>눈매학</b>
+              <span>눈두덩 두께, 모근 노출, 좌우 개방감 차이를 읽고 디자인을 정하는 기준</span>
+            </div>
+            <div class="area">
+              <em>Rod</em>
+              <b>롯드학</b>
+              <span>롯드 지름·재질·마는 방향이 컬의 형태와 유지력을 바꾸는 원리</span>
+            </div>
+            <div class="area">
+              <em>Perm</em>
+              <b>펌제학</b>
+              <span>1제와 2제의 작용, 모발 손상, 연화를 읽는 판단</span>
+            </div>
+            <div class="area">
+              <em>Hair</em>
+              <b>모발학</b>
+              <span>모질·손상도·역모에 따라 달라지는 설계와 전처리</span>
+            </div>
+          </div>
+
+          <div class="patent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 14.6 8l5.4.8-3.9 3.8.9 5.4L12 15.5 7 18l.9-5.4L4 8.8 9.4 8Z"/><path d="M12 21.2v-3.2"/></svg>
+            <div>
+              <b>특허등록 무롯드 기술</b>
+              <p>롯드 없이 형태를 만드는 파피뷰티의 특허등록 기술입니다. 롯드가 닿기 어려운 부위와 짧은 속눈썹까지 설계의 폭을 넓혀 줍니다.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="sec">
+          <div class="sec-head">
+            <p class="sec-kicker">In Practice</p>
+            <h2>수업에서 다루는 실제 시술</h2>
+            <p class="sec-sub">파피뷰티 시술 사진과 수강 자료입니다.</p>
+          </div>
+          <div class="gallery">
+            <figure>
+              <img src="assets/dual-perm.jpg" width="900" height="1311" alt="위·언더 듀얼펌 시술 후 위아래 속눈썹이 모두 컬링된 모습" loading="lazy" decoding="async">
+              <figcaption>위 + 언더 듀얼펌</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/under-perm.jpg" width="900" height="1087" alt="언더펌 시술 후 아래 속눈썹이 정돈된 모습" loading="lazy" decoding="async">
+              <figcaption>언더펌</figcaption>
+            </figure>
+            <figure class="wide">
+              <img src="assets/rod-comparison.jpg" width="900" height="1125" alt="수강 자료: 미꾸리롯드 시술 후 눈매, 시술 전 눈매 분석 표시, 식빵롯드 시술 후 눈매 비교" loading="lazy" decoding="async">
+              <figcaption>롯드 비교 · 미꾸리 / 식빵</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="sec">
+          <div class="sec-head">
+            <p class="sec-kicker">Class Lineup</p>
+            <h2>전체 클래스 라인업</h2>
+            <p class="sec-sub">지금 상태에 맞는 과정부터 시작하시면 됩니다. 어떤 과정이 맞을지 모르시면 <a href="#diagnosis" data-goto="diagnosis" style="color:var(--accent-ink);font-weight:600">30초 진단</a>부터.</p>
+          </div>
+          <div class="lineup">
+            <article class="cls">
+              <p class="cls-en">One-day</p>
+              <h3>원데이 클래스</h3>
+              <p>하루 동안 핵심 하나를 손에 익히는 1:1 밀착 수업. 눈매 분석부터 롯드 선택, 연화까지 한 사람의 눈으로 끝까지 봅니다.</p>
+              <div class="cls-tags"><span>1:1</span><span>눈매 분석</span><span>롯드 선택</span></div>
+            </article>
+            <article class="cls">
+              <p class="cls-en">Re-take</p>
+              <h3>재수강 클래스</h3>
+              <p>이론은 아는데 현장에서 흔들리는 지점을 교정합니다. 유지력이 떨어지는 원인과 언더펌·듀얼펌 동선을 다시 잡습니다.</p>
+              <div class="cls-tags"><span>교정</span><span>유지력</span><span>언더펌</span></div>
+            </article>
+            <article class="cls">
+              <p class="cls-en">Start-up</p>
+              <h3>창업반</h3>
+              <p>펌의 원리부터 실전 시술, 오픈 준비까지 한 번에. 배운 기술을 매장에서 굴러가게 만드는 세팅까지 함께 봅니다.</p>
+              <div class="cls-tags"><span>기초</span><span>실전 시술</span><span>오픈 세팅</span></div>
+            </article>
+            <article class="cls">
+              <p class="cls-en">Instructor</p>
+              <h3>특허기술 강사반</h3>
+              <p>특허등록 무롯드 기술과 4대 영역을 정리해, 설명하고 시연하고 피드백하는 강사의 순서로 다시 세웁니다.</p>
+              <div class="cls-tags"><span>무롯드</span><span>4대 영역</span><span>커리큘럼</span></div>
+            </article>
+            <article class="cls">
+              <p class="cls-en">Class × AI</p>
+              <h3>AI 교육자료 클래스</h3>
+              <p>내 시술법을 교재·슬라이드·카드뉴스로 남기는 과정. 강사반과 함께 들을 때 가장 빠르게 정리됩니다.</p>
+              <div class="cls-tags"><span>교재</span><span>슬라이드</span><span>카드뉴스</span></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="sec">
+          <div class="sec-head">
+            <p class="sec-kicker">FAQ</p>
+            <h2>자주 묻는 질문</h2>
+            <p class="sec-sub">수강 전에 많이 확인하시는 내용입니다.</p>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>타지역에서도 수강할 수 있나요?</summary>
+              <div class="a">네. 수강생은 전국에서 오십니다. 기본은 대구 본점 방문 수업이고, 전국 세미나·특강 일정과 온라인 연계 일정은 <a href="https://blog.naver.com/ppooa79/224497571229">블로그</a>와 파피피플 단톡방에 먼저 공지합니다.</div>
+            </details>
+            <details>
+              <summary>재료는 포함인가요, 지참인가요?</summary>
+              <div class="a">과정에 따라 다릅니다. 실습에 쓰는 재료·롯드·기자재와 개인 준비물의 범위를 수강 확정 시 과정별로 정리해 안내드립니다. 문의하실 때 함께 물어보시면 바로 확인해 드립니다.</div>
+            </details>
+            <details>
+              <summary>모델 실습이 있나요?</summary>
+              <div class="a">모델을 대고 직접 손을 익히는 실습 중심으로 진행합니다. 모델 준비 방식과 실습 시간은 과정과 일정에 맞춰 안내드립니다.</div>
+            </details>
+            <details>
+              <summary>수료 후에도 피드백을 받을 수 있나요?</summary>
+              <div class="a">수료 후 현장에서 막히는 부분을 이어서 물어보실 수 있도록 안내드립니다. 파피피플 단톡방에서도 계속 질문하실 수 있습니다.</div>
+            </details>
+            <details>
+              <summary>강사반은 어떤 분이 들을 수 있나요?</summary>
+              <div class="a">현업 원장님과 교육을 준비하시는 분을 기준으로 합니다. 특허등록 무롯드 기술과 눈매학·롯드학·펌제학·모발학 정리, 나만의 교육자료 제작을 함께 다룹니다. 과정별 일정과 준비물은 <a href="https://naver.me/xLNXRlUr">수강 문의 폼</a>으로 확인해 드립니다.</div>
+            </details>
+          </div>
+        </section>
+
+        <section class="final-cta">
+          <p class="eyebrow">Enroll</p>
+          <h2>어떤 과정부터 들어야 할지 모르겠다면</h2>
+          <p>4문항 진단으로 시작점을 잡고, 문의에 경력과 목표를 남겨 주세요. 과정과 일정은 확인 후 함께 정합니다.</p>
+          <div class="cta-row">
+            <a class="btn grow" href="https://naver.me/xLNXRlUr">수강 문의 폼 바로가기</a>
+            <a class="btn ghost" href="tel:010-7682-6287">전화 문의 010-7682-6287</a>
+          </div>
+          <div class="final-links">
+            <a href="https://blog.naver.com/ppooa79/224497571229">전체 커리큘럼 블로그</a>
+            <a href="https://m.place.naver.com/place/1451800954/home">네이버 플레이스</a>
+            <a href="https://poppybeautyacademy.github.io/">파피뷰티 홈</a>
+            <a href="#diagnosis" data-goto="diagnosis">맞춤 과정 진단</a>
+          </div>
+        </section>
+
+        <div class="foot">
+          <b>POPPY BEAUTY</b> · 대구 동구 반야월로28길 63, 2층<br>
+          속눈썹펌 전문샵 &amp; 전국구 아카데미 · 신기역 1번 출구 426m
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- academy cta dock -->
+  <div class="dock" id="ctaDock" hidden>
+    <a class="btn wide" href="https://naver.me/xLNXRlUr">수강 문의 폼</a>
+    <a class="btn ghost" href="tel:010-7682-6287">전화 문의</a>
+  </div>
+
+  <!-- tabbar -->
+  <nav class="tabbar" role="tablist" aria-label="아카데미 메뉴">
+    <button type="button" class="tabbtn is-on" id="tab-diagnosis" role="tab" data-tab="diagnosis" aria-selected="true" aria-controls="panel-diagnosis">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6.4"/><path d="m15.4 15.4 4.2 4.2"/><path d="M8.4 10.6h4.4M10.6 8.4v4.4"/></svg>
+      <span>과정 진단</span>
+    </button>
+    <button type="button" class="tabbtn" id="tab-check" role="tab" data-tab="check" aria-selected="false" tabindex="-1" aria-controls="panel-check">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.4 3.2h5.2M10.2 3.2v5.1L6.1 16a2.6 2.6 0 0 0 2.3 3.8h7.2a2.6 2.6 0 0 0 2.3-3.8l-4.1-7.7V3.2"/><path d="M7.8 14.4h8.4"/></svg>
+      <span>시술 체크</span>
+    </button>
+    <button type="button" class="tabbtn" id="tab-academy" role="tab" data-tab="academy" aria-selected="false" tabindex="-1" aria-controls="panel-academy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.4 13.7 8l4.6.5-3.4 3.1.9 4.6L12 14l-3.8 2.2.9-4.6L5.7 8.5 10.3 8Z"/><path d="M6.6 19.2h10.8"/></svg>
+      <span>아카데미</span>
+    </button>
+  </nav>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,r){ return (r||document).querySelector(s); };
+  var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+  /* ---------- 탭 ---------- */
+  var tabKeys = ['diagnosis','check','academy'];
+  var panels = {
+    diagnosis: $('#panel-diagnosis'),
+    check: $('#panel-check'),
+    academy: $('#panel-academy')
+  };
+  var tabBtns = $$('.tabbtn');
+  var dock = $('#ctaDock');
+
+  function setTab(key, updateHash){
+    if(tabKeys.indexOf(key) < 0) key = 'diagnosis';
+    tabBtns.forEach(function(b){
+      var on = b.getAttribute('data-tab') === key;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+    });
+    tabKeys.forEach(function(k){
+      var el = panels[k], on = (k === key);
+      if(on){
+        el.hidden = false;
+        el.classList.remove('is-active');
+        void el.offsetWidth;
+        el.classList.add('is-active');
+      } else {
+        el.hidden = true;
+        el.classList.remove('is-active');
+      }
+    });
+    if(dock) dock.hidden = (key !== 'academy');
+    document.body.setAttribute('data-tab', key);
+    if(updateHash !== false){
+      try{ history.replaceState(null, '', '#' + key); }catch(e){}
+    }
+    window.scrollTo(0,0);
+  }
+
+  tabBtns.forEach(function(b){
+    b.addEventListener('click', function(){ setTab(b.getAttribute('data-tab')); });
+    b.addEventListener('keydown', function(e){
+      var i = tabKeys.indexOf(b.getAttribute('data-tab'));
+      if(e.key === 'ArrowRight' || e.key === 'ArrowLeft'){
+        e.preventDefault();
+        var n = (i + (e.key === 'ArrowRight' ? 1 : -1) + tabKeys.length) % tabKeys.length;
+        setTab(tabKeys[n]);
+        tabBtns[n].focus();
+      }
+      if(e.key === 'Home'){ e.preventDefault(); setTab(tabKeys[0]); tabBtns[0].focus(); }
+      if(e.key === 'End'){ e.preventDefault(); setTab(tabKeys[tabKeys.length-1]); tabBtns[tabKeys.length-1].focus(); }
+    });
+  });
+
+  $$('[data-goto]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      setTab(a.getAttribute('data-goto'));
+    });
+  });
+
+  /* ---------- 진단 퀴즈 ---------- */
+  var W = {
+    '1': { '1': {startup:3, oneday:1}, '2': {oneday:3, retake:1}, '3': {retake:3, instructor:1, ai:1}, '4': {instructor:3, ai:2} },
+    '2': { '1': {retake:3, oneday:2}, '2': {oneday:3, startup:2}, '3': {retake:3, oneday:1}, '4': {ai:4, instructor:2} },
+    '3': { '1': {oneday:6}, '2': {startup:6}, '3': {retake:6}, '4': {instructor:6, ai:6} },
+    '4': { '1': {}, '2': {}, '3': {} }
+  };
+
+  var COURSES = {
+    oneday: {
+      name: '1:1 밀착 원데이 클래스',
+      en: 'One-day 1:1 Class',
+      tags: ['1:1 밀착', '눈매 분석', '연화 판단'],
+      why: '하루 동안 눈매 분석 → 롯드 선택 → 연화까지 한 사람의 눈을 끝까지 보는 과정입니다. 설명을 듣는 것보다 손이 기억할 때까지 붙어서 보는 쪽이 빠릅니다.',
+      points: [
+        '내 눈매·모질 기준으로 롯드를 고르는 법',
+        '연화를 시간이 아니라 모발 반응으로 읽는 판단',
+        '시술 전 눈매 분석과 좌우 밸런스 잡기'
+      ]
+    },
+    startup: {
+      name: '창업 · 기초 마스터 클래스',
+      en: 'Start-up Master Class',
+      tags: ['기초 원리', '실전 시술', '오픈 세팅'],
+      why: '펌의 원리부터 실전 시술, 매장 오픈 준비까지 한 번에 잡는 과정입니다. 처음 시작하실 때 가장 시간을 아껴 주는 순서입니다.',
+      points: [
+        '1제·2제의 작용과 모발 손상을 줄이는 순서',
+        '눈매별 롯드 선택과 기본 시술 동선',
+        '시술 메뉴·가격·상담 세팅까지'
+      ]
+    },
+    retake: {
+      name: '재수강 교정 클래스',
+      en: 'Re-take Correction Class',
+      tags: ['교정', '유지력', '언더펌'],
+      why: '이론은 아는데 현장에서 흔들리는 지점을 손으로 교정하는 과정입니다. 배운 것을 다시 듣는 게 아니라, 결과가 달라지는 변수만 짚습니다.',
+      points: [
+        '연화가 빠르거나 늦을 때 결과가 어떻게 갈리는지',
+        '유지력이 떨어지는 원인 — 롯드·장력·2제',
+        '언더펌과 듀얼펌 동선 정리'
+      ]
+    },
+    instructor: {
+      name: '특허기술 강사반',
+      en: 'Instructor Class',
+      tags: ['특허 무롯드', '4대 영역', '커리큘럼'],
+      why: '특허등록 무롯드 기술과 4대 영역을 정리해, 가르치는 순서로 다시 세우는 과정입니다. 내 기술을 남에게 옮길 수 있는 형태로 만듭니다.',
+      points: [
+        '특허등록 무롯드 기술의 원리와 시연',
+        '눈매학·롯드학·펌제학·모발학 연결 정리',
+        '가르치는 순서 — 설명·시연·피드백 설계'
+      ]
+    },
+    ai: {
+      name: 'AI 교육자료 클래스 (강사반 & AI)',
+      en: 'Class × AI',
+      tags: ['교재', '슬라이드', '카드뉴스'],
+      why: '내 시술법을 교재·슬라이드·카드뉴스로 남기는 과정입니다. 머릿속 동선을 문서로 꺼내 놓으면 강의도 상담도 훨씬 빨라집니다.',
+      points: [
+        '내 시술 동선을 문서·슬라이드로 구조화',
+        'AI로 교재 초안·이미지·카드뉴스 만들기',
+        '수강생에게 나눠 줄 자료 세트 완성'
+      ]
+    }
+  };
+
+  var FMT = {
+    '1': { title: '수강 방식 · 대구 본점 방문', body: '대구 동구 반야월로28길 63, 2층 (신기역 1번 출구 426m). 1:1로 진행하고, 날짜는 문의에서 함께 정합니다.' },
+    '2': { title: '수강 방식 · 전국 세미나 · 특강 연계', body: '전국 세미나·특강 일정은 블로그와 파피피플 단톡방에 먼저 공지됩니다. 원하시는 지역을 문의에 남겨 주시면 일정이 잡힐 때 안내드립니다.' },
+    '3': { title: '수강 방식 · 온라인 · 단톡 연계', body: '온라인으로 먼저 들을 수 있는 범위와 꼭 방문해야 하는 실습 범위를 문의 시 안내드립니다. 교재·자료 파트는 온라인으로 먼저 정리하는 편이 빠릅니다.' }
+  };
+
+  var state = {'1':null,'2':null,'3':null,'4':null};
+  var busy = false;
+  var step = 1;
+  var steps = $$('.q-step');
+  var bar = $('#quizBar');
+  var barWrap = $('#quizBarWrap');
+  var count = $('#quizCount');
+  var backBtn = $('#quizBack');
+  var resetBtn = $('#quizReset');
+  var resultEl = $('#quizResult');
+  var quizEl = $('#quiz');
+
+  function paint(){
+    steps.forEach(function(s){
+      s.hidden = (Number(s.getAttribute('data-step')) !== step);
+    });
+    var done = 0;
+    for(var k=1;k<=4;k++){ if(state[k] !== null) done++; }
+    var pct = Math.round((done/4)*100);
+    if(bar) bar.style.width = pct + '%';
+    if(barWrap) barWrap.setAttribute('aria-valuenow', String(done));
+    if(count) count.textContent = step + ' / 4';
+    if(backBtn) backBtn.hidden = (step <= 1);
+    if(resetBtn) resetBtn.hidden = (done === 0);
+    $$('.opt').forEach(function(o){
+      var q = o.getAttribute('data-q'), v = o.getAttribute('data-v');
+      o.setAttribute('aria-pressed', String(state[q] === v));
+    });
+  }
+
+  function recommend(){
+    var score = {};
+    Object.keys(COURSES).forEach(function(k){ score[k] = 0; });
+    var q3 = state['3'];
+    [1,2,3,4].forEach(function(q){
+      var v = state[String(q)];
+      if(!v) return;
+      var w = (W[String(q)] && W[String(q)][v]) || {};
+      Object.keys(w).forEach(function(k){ score[k] += w[k]; });
+    });
+    // Q3에서 강사반&AI를 고른 경우, 교재 고민이면 AI를 우선
+    if(q3 === '4' && state['2'] === '4'){ score.ai += 1.5; }
+    if(q3 === '4' && state['2'] !== '4'){ score.instructor += 0.5; }
+
+    var ranked = Object.keys(score).sort(function(a,b){
+      if(score[b] !== score[a]) return score[b] - score[a];
+      var q3w = function(k){ return (W['3'][q3] && W['3'][q3][k]) || 0; };
+      return q3w(b) - q3w(a);
+    });
+    return { top: ranked[0], second: ranked[1], score: score };
+  }
+
+  function label(q, v){
+    var o = $('.opt[data-q="'+q+'"][data-v="'+v+'"] .opt-t');
+    return o ? o.textContent.trim() : '';
+  }
+
+  function showResult(){
+    var r = recommend();
+    var c = COURSES[r.top];
+    if(!c) return;
+    $('#resName').textContent = c.name;
+    $('#resEn').textContent = c.en;
+    var picks = ['1','2','3'].map(function(q){
+      var v = state[q];
+      return v ? label(q, v) : '';
+    }).filter(Boolean);
+    $('#resWhy').textContent = '「' + picks.join('」 · 「') + '」로 답하셨습니다. ' + c.why;
+
+    var tagWrap = $('#resTags');
+    tagWrap.textContent = '';
+    c.tags.forEach(function(t){
+      var s = document.createElement('span');
+      s.className = 'chip';
+      s.textContent = t;
+      tagWrap.appendChild(s);
+    });
+
+    var ul = $('#resPoints');
+    ul.textContent = '';
+    c.points.forEach(function(p){
+      var li = document.createElement('li');
+      li.textContent = p;
+      ul.appendChild(li);
+    });
+
+    var f = FMT[state['4']] || FMT['1'];
+    $('#resFmtTitle').textContent = f.title;
+    $('#resFmtBody').textContent = f.body;
+
+    var sec = COURSES[r.second];
+    $('#resAlso').textContent = sec ? sec.name : '—';
+
+    quizEl.hidden = true;
+    resultEl.hidden = false;
+    resultEl.classList.remove('is-on');
+    void resultEl.offsetWidth;
+    resultEl.classList.add('is-on');
+    window.scrollTo(0, 0);
+  }
+
+  $$('.opt').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(busy) return;
+      busy = true;
+      var q = btn.getAttribute('data-q');
+      var v = btn.getAttribute('data-v');
+      state[q] = v;
+      paint();
+      setTimeout(function(){
+        busy = false;
+        if(step < 4){ step += 1; paint(); }
+        else { showResult(); }
+      }, 190);
+    });
+  });
+
+  if(backBtn){
+    backBtn.addEventListener('click', function(){
+      if(step > 1){ step -= 1; paint(); }
+    });
+  }
+
+  function resetQuiz(){
+    state = {'1':null,'2':null,'3':null,'4':null};
+    step = 1;
+    busy = false;
+    resultEl.hidden = true;
+    resultEl.classList.remove('is-on');
+    quizEl.hidden = false;
+    paint();
+    window.scrollTo(0,0);
+  }
+  if(resetBtn) resetBtn.addEventListener('click', resetQuiz);
+  var again = $('#quizAgain');
+  if(again) again.addEventListener('click', resetQuiz);
+
+  paint();
+
+  /* ---------- 시술 체크 툴 ---------- */
+  var EYE = [
+    { t:'무쌍 · 속쌍', rod:'눈두덩이 모근을 덮어 뿌리가 숨기 쉽습니다. 롯드를 낮게·작게 잡고 뿌리부터 감아 올려 컬이 눈두덩에 먹히지 않게 합니다.', care:'눈두덩을 밀어 올려 모근 노출을 확인한 뒤 롯드를 앉힙니다. 과한 볼륨보다 결을 살리는 쪽이 자연스럽습니다.' },
+    { t:'겹쌍 · 아웃라인', rod:'모근 노출이 좋아 롯드를 세워 감을 수 있습니다. 중~대형 롯드로도 형태가 살아나 L·U컬까지 시도할 수 있습니다.', care:'겹쌍은 한쪽만 풀려도 눈이 달라 보입니다. 좌우 모근 노출 차이를 먼저 확인하고 롯드 각도를 맞춥니다.' },
+    { t:'처진 눈 · 안검하수', rod:'눈꼬리 쪽으로 방향을 살짝 틀어 올려 시선을 띄웁니다. 위 컬만으로 부족하면 언더펌을 함께 설계합니다.', care:'눈꺼풀 처짐이 있는 경우 위 컬이 무거우면 더 처져 보입니다. 롯드를 크게 잡고 힘을 빼는 쪽이 안전합니다.' },
+    { t:'돌출 · 함몰 눈매', rod:'돌출 눈매는 롯드를 눕혀 낮게, 볼륨보다 결 정리로 갑니다. 함몰 눈매는 뿌리를 세워 볼륨을 만들고 롯드는 작게 잡습니다.', care:'같은 롯드라도 높이와 각도로 갈립니다. 돌출은 과한 컬이 부담스럽고, 함몰은 컬이 눌리면 더 꺼져 보입니다.' }
+  ];
+  var HAIR = [
+    { t:'굵고 뻣뻣한 직모', rod:'1제가 늦게 듭니다. 연화를 충분히 주고 롯드에 장력을 걸어 형태를 잡습니다. 컬이 서야 유지력이 생깁니다.', care:'시간을 정해 두기보다 모발이 풀리는 반응을 보고 빼야 합니다. 장력을 빼고 감으면 굵은 모는 금방 풀립니다.' },
+    { t:'얇고 힘없는 연모', rod:'과연화가 먼저 옵니다. 연화를 짧게, 힘을 빼고 감고 2제로 형태를 고정합니다.', care:'연모는 컬을 만들기보다 유지하는 쪽이 어렵습니다. 2제 전 물기를 충분히 제거하고 정확한 시간을 지킵니다.' },
+    { t:'손상 · 이전 펌 잔존', rod:'이전 컬과 새 컬이 겹칩니다. 연화를 더 짧게 잡고, 전처리로 모발을 정돈한 뒤 감습니다.', care:'잔존 컬 방향을 먼저 읽고 같은 방향으로 겹치지 않게 잡습니다. 손상 모는 2제까지 힘이 남지 않으니 과감하게 빼는 판단이 필요합니다.' },
+    { t:'역모 · 첩모난생', rod:'모근 방향이 반대라 롯드 위치를 조정합니다. 억지로 감지 말고 부분 시술로 나눠 접근합니다.', care:'역모는 롯드를 대는 위치와 각도가 먼저입니다. 눈에 닿는 부위는 범위를 줄여 설계하고, 자극 여부를 확인합니다.' }
+  ];
+  var MOOD = [
+    { t:'J~C컬', rod:'롯드를 크게 잡고 힘을 빼서 자연스러운 결을 냅니다. 눈매 보정은 컬을 세우기보다 높이로만 잡습니다.', care:'큰 롯드는 연화가 조금 늦게 보여도 형태가 남습니다. 대신 2제를 확실히 먹여야 풀리지 않습니다.' },
+    { t:'L·U컬', rod:'롯드를 작게(미꾸리 계열) 잡고 뿌리부터 감아 컬을 세웁니다. 대신 연화와 2제 정확도가 결과를 좌우합니다.', care:'작은 롯드는 장력이 세게 걸려 과연화가 빨리 옵니다. 뿌리부터 고르게 감겼는지 확인한 뒤 연화를 봅니다.' },
+    { t:'언더펌 병행', rod:'위 컬보다 언더를 한 단계 작게 잡고, 위·아래 컬 방향을 맞춰 눈매를 정리합니다.', care:'언더는 위보다 연화가 빨리 옵니다. 위와 시간을 같이 두지 말고 언더를 먼저 확인합니다.' }
+  ];
+
+  var pick = {eye:null, hair:null, mood:null};
+  var segBtns = $$('.seg button');
+  var emptyEl = $('#checkEmpty');
+  var resEl = $('#checkResult');
+  var progEl = $('#toolProgress');
+  var toolReset = $('#toolReset');
+
+  function toolPaint(){
+    var n = 0;
+    segBtns.forEach(function(b){
+      var k = b.getAttribute('data-k'), v = b.getAttribute('data-v');
+      var on = (pick[k] === v);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    ['eye','hair','mood'].forEach(function(k){ if(pick[k] !== null) n++; });
+    progEl.textContent = n + ' / 3 선택';
+    if(toolReset) toolReset.hidden = (n === 0);
+    if(n === 3){ renderTool(); } else {
+      emptyEl.hidden = false;
+      resEl.hidden = true;
+      resEl.classList.remove('is-on');
+    }
+  }
+
+  function renderTool(){
+    var e = EYE[Number(pick.eye)], h = HAIR[Number(pick.hair)], m = MOOD[Number(pick.mood)];
+    if(!e || !h || !m) return;
+
+    $('#crTitle').textContent = e.t + ' · ' + h.t + ' · ' + m.t;
+    var tagWrap = $('#crTags');
+    tagWrap.textContent = '';
+    [m.t, e.t, h.t].forEach(function(t){
+      var s = document.createElement('span');
+      s.className = 'chip'; s.textContent = t;
+      tagWrap.appendChild(s);
+    });
+
+    var rod = $('#crRod'); rod.textContent = '';
+    [m.rod, e.rod].forEach(function(txt){
+      var li = document.createElement('li'); li.textContent = txt; rod.appendChild(li);
+    });
+
+    var care = $('#crCare'); care.textContent = '';
+    [h.rod, h.care].forEach(function(txt){
+      var li = document.createElement('li'); li.textContent = txt; care.appendChild(li);
+    });
+
+    emptyEl.hidden = true;
+    resEl.hidden = false;
+    resEl.classList.remove('is-on');
+    void resEl.offsetWidth;
+    resEl.classList.add('is-on');
+  }
+
+  segBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var k = b.getAttribute('data-k'), v = b.getAttribute('data-v');
+      pick[k] = (pick[k] === v) ? null : v;
+      toolPaint();
+      if(pick.eye !== null && pick.hair !== null && pick.mood !== null){
+        var top = resEl.getBoundingClientRect().top;
+        if(top > window.innerHeight * 0.75){
+          resEl.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      }
+    });
+  });
+
+  if(toolReset){
+    toolReset.addEventListener('click', function(){
+      pick = {eye:null, hair:null, mood:null};
+      toolPaint();
+      window.scrollTo(0,0);
+    });
+  }
+
+  toolPaint();
+
+  /* ---------- 초기 탭 (hash) ---------- */
+  var hash = (location.hash || '').replace('#','');
+  setTab(tabKeys.indexOf(hash) >= 0 ? hash : 'diagnosis', false);
+})();
+</script>
+</body>
+</html>
