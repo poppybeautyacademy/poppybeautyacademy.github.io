@@ -33,6 +33,9 @@
   --hero-wash-3:#CFC2DB;
   --shadow:0 26px 70px -40px rgba(36,30,40,.45);
   --shadow-btn:0 12px 30px -16px rgba(36,30,40,.6);
+  --err:#A63A44;
+  --err-bg:rgba(166,58,68,.09);
+  --err-line:rgba(166,58,68,.3);
 
   --wrap:1120px;
   --r-lg:24px;
@@ -58,6 +61,9 @@
     --hero-wash-3:#1C1722;
     --shadow:0 26px 70px -40px rgba(0,0,0,.9);
     --shadow-btn:0 12px 30px -16px rgba(0,0,0,.9);
+    --err:#FFA6AE;
+    --err-bg:rgba(255,166,174,.1);
+    --err-line:rgba(255,166,174,.32);
   }
 }
 
@@ -675,6 +681,53 @@ section[id]{scroll-margin-top:72px}
   .cta-row .btn{flex:1 1 100%}
 }
 
+/* ---------- kakao / quick inquiry ---------- */
+.btn-kakao{background:#FEE500;color:#191600;box-shadow:0 12px 30px -16px rgba(36,30,40,.35)}
+.btn-kakao:hover{background:#F6DC00;box-shadow:0 16px 34px -16px rgba(36,30,40,.45)}
+.inquiry-grid{display:grid;gap:clamp(20px,3.4vw,36px);margin-top:clamp(24px,4vw,38px);align-items:start}
+@media (min-width:900px){.inquiry-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+.inq-lead{font-size:14.5px;line-height:1.78;color:var(--muted);max-width:38ch}
+.inq-direct{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.inq-direct .link-inline.kakao{background:#FEE500;color:#191600;border-color:transparent}
+.inq-direct .link-inline.kakao:hover{background:#F6DC00}
+.inq-points{display:grid;gap:7px;margin-top:20px;font-size:12.8px;line-height:1.65;color:var(--muted)}
+.inq-points li{position:relative;padding-left:15px}
+.inq-points li::before{content:"";position:absolute;left:1px;top:8px;width:5px;height:5px;border-radius:50%;background:var(--moss);opacity:.75}
+.inq-points a{color:var(--fg);font-weight:600;border-bottom:1px solid var(--line)}
+.inq-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,3.2vw,30px);box-shadow:var(--shadow)}
+.inq-form{display:grid;gap:14px}
+.inq-fields{display:grid;gap:14px}
+@media (min-width:560px){.inq-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.inq-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.inq-field.full{grid-column:1/-1}
+.inq-field label{font-size:12.5px;font-weight:600;color:var(--fg);letter-spacing:.01em}
+.inq-field label .req{color:var(--accent);margin-left:2px}
+.inq-field label .opt-label{font-weight:500;color:var(--muted)}
+.inq-field input,.inq-field select{width:100%;min-width:0;font:inherit;font-size:14px;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:0 13px;min-height:48px;transition:border-color .2s ease}
+.inq-field select{appearance:none;-webkit-appearance:none;padding-right:38px;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 19px) 21px,calc(100% - 14px) 21px;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.inq-field input::placeholder{color:var(--muted);opacity:.72}
+.inq-field input:focus,.inq-field select:focus{border-color:var(--moss)}
+.inq-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.inq-submit{width:100%;border:0;cursor:pointer}
+.inq-submit:disabled{opacity:.62;cursor:default}
+.inq-note{font-size:11.5px;line-height:1.55;color:var(--muted)}
+.inq-status{display:none;padding:12px 14px;border-radius:11px;font-size:12.8px;line-height:1.65;border:1px solid transparent}
+.inq-status.is-show{display:block}
+.inq-status.loading,.inq-status.ok{background:var(--accent-soft);color:var(--fg);border-color:var(--line-soft)}
+.inq-status.err{background:var(--err-bg);color:var(--err);border-color:var(--err-line)}
+.inq-status a{font-weight:600;color:inherit;border-bottom:1px solid currentColor;padding-bottom:1px}
+.inq-status .fallback{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px}
+.dock .kakao{background:#FEE500;color:#191600;flex:1.15}
+.dock .sms{flex:1}
+.dock .tel{flex:.8;padding:0 8px}
+@media (max-width:360px){
+  .dock{gap:6px;padding-inline:10px}
+  .dock a{font-size:12px;padding:0 4px;min-height:44px}
+  .dock .primary,.dock .kakao{flex:1.15}
+  .dock .sms{flex:1}
+  .dock .tel{flex:.8}
+}
+
 /* ---------- wide screens: a little more presence ---------- */
 @media (min-width:900px){
   .hero-lead{font-size:16.5px}
@@ -717,6 +770,7 @@ noscript .noscript-note{
     </a>
     <nav class="nav" aria-label="주요 안내">
       <a href="#academy">아카데미</a>
+      <a href="#inquiry">간편 문의</a>
       <a href="#care">시술 · 홈케어</a>
       <a href="#visit">오시는 길</a>
       <a href="#faq">FAQ</a>
@@ -748,10 +802,12 @@ noscript .noscript-note{
         </ul>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">아카데미 수강 문의</a>
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_WxiLTG/chat" target="_blank" rel="noopener">카톡 상담</a>
           <a class="btn btn-ghost" href="sms:010-7682-6287">문자 문의</a>
           <a class="btn btn-ghost" href="https://m.place.naver.com/place/1451800954/home" target="_blank" rel="noopener">네이버 플레이스 예약</a>
         </div>
         <div class="link-row">
+          <a href="#inquiry">10초 간편 문의 <span aria-hidden="true">→</span></a>
           <a href="https://blog.naver.com/ppooa79/224497571229" target="_blank" rel="noopener">수강 커리큘럼 블로그 <span aria-hidden="true">↗</span></a>
           <a href="tel:010-7682-6287">전화 010-7682-6287 <span aria-hidden="true">↗</span></a>
         </div>
@@ -879,10 +935,70 @@ noscript .noscript-note{
     </div>
   </section>
 
+  <!-- INQUIRY -->
+  <section class="sec" id="inquiry">
+    <div class="wrap">
+      <p class="sec-index"><b>02</b> Quick Inquiry</p>
+      <h2>10초 간편 문의</h2>
+      <p class="sec-sub">복잡한 폼 없이 이름과 연락처, 관심 과정만 남겨 주세요. 확인 후 직접 연락드립니다.</p>
+
+      <div class="inquiry-grid">
+        <div class="inq-intro">
+          <p class="eyebrow">Talk · Text · Call</p>
+          <p class="inq-lead">원하는 과정을 고르고 간단히 보내면 접수됩니다. 급하시면 카카오톡, 문자, 전화로 바로 문의하셔도 됩니다.</p>
+          <div class="inq-direct">
+            <a class="link-inline kakao" href="https://pf.kakao.com/_WxiLTG/chat" target="_blank" rel="noopener">카톡 상담 <span aria-hidden="true">↗</span></a>
+            <a class="link-inline" href="sms:010-7682-6287">문자 010-7682-6287</a>
+            <a class="link-inline" href="tel:010-7682-6287">전화 010-7682-6287</a>
+          </div>
+          <ul class="inq-points">
+            <li>이름과 연락처만 남기면 접수됩니다.</li>
+            <li>보내신 내용은 파피뷰티 상담 안내 목적으로만 사용합니다.</li>
+            <li>자세히 남기고 싶으시면 <a href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">네이버 수강 문의 폼 ↗</a>을 이용하셔도 됩니다.</li>
+          </ul>
+        </div>
+
+        <div class="inq-card">
+          <form id="quickForm" class="inq-form" novalidate>
+            <div class="inq-fields">
+              <div class="inq-field">
+                <label for="inqName">이름 <span class="req" aria-hidden="true">*</span></label>
+                <input id="inqName" name="이름" type="text" autocomplete="name" required placeholder="성함">
+              </div>
+              <div class="inq-field">
+                <label for="inqPhone">연락처 <span class="req" aria-hidden="true">*</span></label>
+                <input id="inqPhone" name="연락처" type="tel" inputmode="tel" autocomplete="tel" required placeholder="010-0000-0000">
+              </div>
+              <div class="inq-field full">
+                <label for="inqCourse">관심 과정 <span class="opt-label">(선택)</span></label>
+                <select id="inqCourse" name="관심 과정">
+                  <option value="">선택해 주세요</option>
+                  <option value="원데이 클래스">원데이 클래스</option>
+                  <option value="창업반">창업반</option>
+                  <option value="재수강반">재수강반</option>
+                  <option value="특허출원 기술 강사반">특허출원 기술 강사반</option>
+                  <option value="시술·기타">시술·기타</option>
+                </select>
+              </div>
+              <div class="inq-field full">
+                <label for="inqMemo">한 줄 메모 <span class="opt-label">(선택)</span></label>
+                <input id="inqMemo" name="한 줄 메모" type="text" maxlength="200" placeholder="궁금한 점이나 희망 일정을 적어 주세요">
+              </div>
+            </div>
+            <input type="text" name="_honey" class="inq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="btn btn-primary inq-submit" id="inqSubmit">간편 문의 보내기</button>
+            <p class="inq-note">보내신 내용은 수강·상담 안내 목적으로만 사용합니다.</p>
+            <div class="inq-status" id="inqStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CARE -->
   <section class="sec" id="care">
     <div class="wrap">
-      <p class="sec-index"><b>02</b> Treatment</p>
+      <p class="sec-index"><b>03</b> Treatment</p>
       <h2>시술 &amp; 홈케어</h2>
       <p class="sec-sub">매장에서 받는 시술과, 집에서 이어가는 홈케어입니다.</p>
 
@@ -990,7 +1106,7 @@ noscript .noscript-note{
   <!-- VISIT -->
   <section class="sec" id="visit">
     <div class="wrap">
-      <p class="sec-index"><b>03</b> Visit</p>
+      <p class="sec-index"><b>04</b> Visit</p>
       <h2>오시는 길</h2>
       <p class="sec-sub">지하철 1호선 신기역 1번 출구에서 426m, 건물 2층입니다.</p>
 
@@ -1008,6 +1124,7 @@ noscript .noscript-note{
           </div>
           <div class="visit-actions">
             <a class="btn btn-primary" href="https://m.place.naver.com/place/1451800954/home" target="_blank" rel="noopener">네이버 플레이스에서 보기</a>
+            <a class="btn btn-kakao" href="https://pf.kakao.com/_WxiLTG/chat" target="_blank" rel="noopener">카톡 상담</a>
             <a class="btn btn-ghost" href="tel:010-7682-6287">전화 문의</a>
             <a class="btn btn-ghost" href="sms:010-7682-6287">문자 문의</a>
           </div>
@@ -1038,7 +1155,7 @@ noscript .noscript-note{
   <section class="sec" id="faq">
     <div class="wrap faq-wrap">
       <div class="faq-head">
-        <p class="sec-index"><b>04</b> FAQ</p>
+        <p class="sec-index"><b>05</b> FAQ</p>
         <h2>자주 묻는 질문</h2>
         <p class="sec-sub">수강·예약·방문 전에 많이 확인하시는 내용을 모았습니다.</p>
       </div>
@@ -1054,7 +1171,7 @@ noscript .noscript-note{
           </h3>
           <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
             <div>
-              <p>네이버 폼으로 상시 접수합니다. 희망 과정 · 성함 · 연락처 · 지역 · 경력 · 희망 시기를 남겨 주시면 확인 후 안내드립니다. <a href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">수강 문의 폼 열기 ↗</a> 폼 작성이 어려우시면 <a href="sms:010-7682-6287">문자 010-7682-6287</a>로도 문의하실 수 있습니다.</p>
+              <p>위의 <a href="#inquiry">10초 간편 문의</a>에 이름과 연락처만 남기시거나, 네이버 폼으로 상시 접수합니다. 희망 과정 · 성함 · 연락처 · 지역 · 경력 · 희망 시기를 남겨 주시면 확인 후 안내드립니다. <a href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">수강 문의 폼 열기 ↗</a> 폼 작성이 어려우시면 <a href="sms:010-7682-6287">문자 010-7682-6287</a>로도 문의하실 수 있습니다.</p>
             </div>
           </div>
         </div>
@@ -1154,6 +1271,8 @@ noscript .noscript-note{
           <span>대구 동구 반야월로28길 63, 2층</span>
           <a href="tel:010-7682-6287">010-7682-6287</a>
           <a href="sms:010-7682-6287">문자 문의</a>
+          <a href="https://pf.kakao.com/_WxiLTG/chat" target="_blank" rel="noopener">카톡 상담</a>
+          <a href="#inquiry">간편 문의</a>
           <span>월–토 10:00 – 20:00</span>
           <span>일요일 정기휴무</span>
         </div>
@@ -1165,8 +1284,9 @@ noscript .noscript-note{
 
 <div class="dock" aria-label="빠른 문의">
   <a class="primary" href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">수강 문의</a>
+  <a class="kakao" href="https://pf.kakao.com/_WxiLTG/chat" target="_blank" rel="noopener">카톡 상담</a>
   <a class="sms" href="sms:010-7682-6287">문자 문의</a>
-  <a class="tel" href="tel:010-7682-6287"><span class="num">010-7682-6287</span></a>
+  <a class="tel" href="tel:010-7682-6287" aria-label="전화 문의 010-7682-6287">전화</a>
 </div>
 
 <script>
@@ -1238,6 +1358,83 @@ noscript .noscript-note{
       });
     }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
     sections.forEach(function(s){ if (s) spy.observe(s); });
+  }
+
+  /* ---- quick inquiry (FormSubmit AJAX) ---- */
+  var quickForm = document.getElementById('quickForm');
+  if (quickForm){
+    var qName = document.getElementById('inqName');
+    var qPhone = document.getElementById('inqPhone');
+    var qCourse = document.getElementById('inqCourse');
+    var qMemo = document.getElementById('inqMemo');
+    var qSubmit = document.getElementById('inqSubmit');
+    var qStatus = document.getElementById('inqStatus');
+    var qHoney = quickForm.querySelector('input[name="_honey"]');
+    var qBusy = false;
+
+    var qShow = function(type, html){
+      qStatus.className = 'inq-status is-show ' + type;
+      qStatus.innerHTML = html;
+    };
+    var qFallback = function(){
+      return '<div class="fallback"><a href="https://pf.kakao.com/_WxiLTG/chat" target="_blank" rel="noopener">카톡 상담 ↗</a><a href="sms:010-7682-6287">문자 010-7682-6287</a><a href="tel:010-7682-6287">전화 010-7682-6287</a></div>';
+    };
+
+    quickForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      if (qBusy) return;
+      var name = qName.value.trim();
+      var phone = qPhone.value.trim();
+      var course = qCourse.value;
+      var memo = qMemo.value.trim();
+      if (qHoney && qHoney.value) return;
+      if (!name){ qShow('err', '이름을 입력해 주세요.'); qName.focus(); return; }
+      var digits = phone.replace(/\D/g, '');
+      if (digits.length < 8 || digits.length > 12){
+        qShow('err', '연락처를 정확히 입력해 주세요. 예: 010-1234-5678');
+        qPhone.focus(); return;
+      }
+      qBusy = true;
+      qSubmit.disabled = true;
+      qSubmit.textContent = '전송 중…';
+      qShow('loading', '문의를 보내는 중입니다…');
+      var payload = {
+        '_subject': '[파피뷰티] 새 수강·상담 문의',
+        '_template': 'table',
+        '_captcha': 'false',
+        '이름': name,
+        '연락처': phone,
+        '관심 과정': course || '미선택',
+        '한 줄 메모': memo || '-',
+        '문의 페이지': '홈페이지 · 10초 간편 문의'
+      };
+      fetch('https://formsubmit.co/ajax/ppooa79@naver.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(function(res){
+        return res.text().then(function(t){
+          var data = null;
+          try { data = JSON.parse(t); } catch(err){}
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          if (data && String(data.success) === 'false') throw new Error(data.message || 'submit failed');
+          return data || {};
+        });
+      }).then(function(){
+        qBusy = false;
+        qSubmit.disabled = false;
+        qSubmit.textContent = '간편 문의 보내기';
+        qName.value = '';
+        qPhone.value = '';
+        qMemo.value = '';
+        qShow('ok', '문의가 접수되었습니다. 확인 후 연락드립니다. 급하시면 아래로 바로 문의하셔도 됩니다.' + qFallback());
+      }).catch(function(){
+        qBusy = false;
+        qSubmit.disabled = false;
+        qSubmit.textContent = '간편 문의 보내기';
+        qShow('err', '전송하지 못했습니다. 잠시 후 다시 시도하시거나 카톡·문자로 문의해 주세요.' + qFallback());
+      });
+    });
   }
 })();
 </script>
