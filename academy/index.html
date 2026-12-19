@@ -164,7 +164,8 @@ body[data-tab="academy"] .main{
 .brand-txt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
 .brand-txt b{font-size:11.5px;letter-spacing:.16em;font-weight:600;text-transform:uppercase}
 .brand-txt span{font-size:11.5px;color:var(--muted);letter-spacing:.02em}
-.top-tel{
+.top-links{flex:none;display:flex;align-items:center;gap:6px}
+.top-tel,.top-sms{
   flex:none;
   display:inline-flex;align-items:center;gap:6px;
   height:34px;padding:0 12px;
@@ -175,8 +176,14 @@ body[data-tab="academy"] .main{
   background:var(--card);
   transition:transform .18s ease, border-color .18s ease;
 }
-.top-tel svg{width:14px;height:14px}
-.top-tel:active{transform:scale(.97)}
+.top-tel svg,.top-sms svg{width:14px;height:14px}
+.top-tel:active,.top-sms:active{transform:scale(.97)}
+@media (max-width:360px){
+  .topbar{padding-left:14px;padding-right:14px}
+  .top-links{gap:4px}
+  .top-tel,.top-sms{padding:0 9px;gap:4px}
+  .top-tel svg,.top-sms svg{width:13px;height:13px}
+}
 
 /* ============ panels ============ */
 .panel{padding:0 0 8px}
@@ -652,10 +659,16 @@ body[data-tab="academy"] .main{
         <span>파피뷰티 아카데미</span>
       </span>
     </a>
-    <a class="top-tel" href="tel:010-7682-6287" aria-label="파피뷰티 전화 문의 010-7682-6287">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h2.2l1.4 3.6-1.8 1.4a12 12 0 0 0 6.7 6.7l1.4-1.8 3.6 1.4v2.2a3 3 0 0 1-3.3 3A16.5 16.5 0 0 1 3.5 6.8a3 3 0 0 1 3-3.3Z"/></svg>
-      <span>전화</span>
-    </a>
+    <div class="top-links">
+      <a class="top-tel" href="tel:010-7682-6287" aria-label="파피뷰티 전화 문의 010-7682-6287">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h2.2l1.4 3.6-1.8 1.4a12 12 0 0 0 6.7 6.7l1.4-1.8 3.6 1.4v2.2a3 3 0 0 1-3.3 3A16.5 16.5 0 0 1 3.5 6.8a3 3 0 0 1 3-3.3Z"/></svg>
+        <span>전화</span>
+      </a>
+      <a class="top-sms" href="sms:010-7682-6287" aria-label="파피뷰티 문자 문의 010-7682-6287">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 5.5A1.5 1.5 0 0 1 6 4h12a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 18 15h-5.6L8.5 18.5V15H6a1.5 1.5 0 0 1-1.5-1.5z"/></svg>
+        <span>문자</span>
+      </a>
+    </div>
   </header>
 
   <main class="main">
@@ -855,10 +868,14 @@ body[data-tab="academy"] .main{
             </div>
             <p class="also"><span>함께 보면 좋은 과정</span> <strong id="resAlso">—</strong></p>
             <div class="cta-row">
-              <a class="btn grow full" href="https://naver.me/xLNXRlUr">이 과정으로 수강 문의하기</a>
+              <a class="btn grow" href="https://naver.me/xLNXRlUr">이 과정으로 수강 문의하기</a>
               <a class="btn ghost" href="tel:010-7682-6287">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h2.2l1.4 3.6-1.8 1.4a12 12 0 0 0 6.7 6.7l1.4-1.8 3.6 1.4v2.2a3 3 0 0 1-3.3 3A16.5 16.5 0 0 1 3.5 6.8a3 3 0 0 1 3-3.3Z"/></svg>
                 전화 상담
+              </a>
+              <a class="btn ghost" href="sms:010-7682-6287">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 5.5A1.5 1.5 0 0 1 6 4h12a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 18 15h-5.6L8.5 18.5V15H6a1.5 1.5 0 0 1-1.5-1.5z"/></svg>
+                문자 상담
               </a>
               <button type="button" class="btn ghost grow" id="quizAgain">다시 진단하기</button>
             </div>
@@ -868,7 +885,7 @@ body[data-tab="academy"] .main{
         <noscript>
           <div class="card pad" style="margin-top:16px">
             <p style="font-size:13px;line-height:1.7">진단 퀴즈는 자바스크립트가 켜져 있어야 동작합니다. 아래로 바로 문의하셔도 됩니다.<br>
-            <a href="https://naver.me/xLNXRlUr" style="color:var(--accent-ink);font-weight:600">수강 문의 폼</a> · <a href="tel:010-7682-6287" style="color:var(--accent-ink);font-weight:600">010-7682-6287</a></p>
+            <a href="https://naver.me/xLNXRlUr" style="color:var(--accent-ink);font-weight:600">수강 문의 폼</a> · <a href="tel:010-7682-6287" style="color:var(--accent-ink);font-weight:600">010-7682-6287</a> · <a href="sms:010-7682-6287" style="color:var(--accent-ink);font-weight:600">문자 010-7682-6287</a></p>
           </div>
         </noscript>
       </div>
@@ -943,8 +960,9 @@ body[data-tab="academy"] .main{
           <div class="convert">
             <p><strong>이 기준을 내 손에 완전히 익히는 눈매학·롯드학·펌제학·특허출원 무롯드 기술</strong> → 파피뷰티에서 배워보세요</p>
             <div class="cta-row">
-              <a class="btn grow" href="#diagnosis" data-goto="diagnosis">맞춤 과정 진단 받기</a>
+              <a class="btn grow full" href="#diagnosis" data-goto="diagnosis">맞춤 과정 진단 받기</a>
               <a class="btn ghost grow" href="https://naver.me/xLNXRlUr">수강 문의하기</a>
+              <a class="btn ghost" href="sms:010-7682-6287">문자 문의</a>
             </div>
           </div>
         </div>
@@ -966,8 +984,9 @@ body[data-tab="academy"] .main{
                 <span class="chip">온라인 · 단톡 연계</span>
               </div>
               <div class="cta-row">
-                <a class="btn grow" href="https://naver.me/xLNXRlUr">수강 문의 폼 바로가기</a>
-                <a class="btn ghost" href="tel:010-7682-6287">010-7682-6287</a>
+                <a class="btn grow full" href="https://naver.me/xLNXRlUr">수강 문의 폼 바로가기</a>
+                <a class="btn ghost" href="tel:010-7682-6287">전화 010-7682-6287</a>
+                <a class="btn ghost" href="sms:010-7682-6287">문자 010-7682-6287</a>
               </div>
             </div>
             <figure class="poster" style="margin-top:18px">
@@ -1112,8 +1131,9 @@ body[data-tab="academy"] .main{
           <h2>어떤 과정부터 들어야 할지 모르겠다면</h2>
           <p>4문항 진단으로 시작점을 잡고, 문의에 경력과 목표를 남겨 주세요. 과정과 일정은 확인 후 함께 정합니다.</p>
           <div class="cta-row">
-            <a class="btn grow" href="https://naver.me/xLNXRlUr">수강 문의 폼 바로가기</a>
-            <a class="btn ghost" href="tel:010-7682-6287">전화 문의 010-7682-6287</a>
+            <a class="btn grow full" href="https://naver.me/xLNXRlUr">수강 문의 폼 바로가기</a>
+            <a class="btn ghost" href="tel:010-7682-6287">전화 010-7682-6287</a>
+            <a class="btn ghost" href="sms:010-7682-6287">문자 010-7682-6287</a>
           </div>
           <div class="final-links">
             <a href="https://blog.naver.com/ppooa79/224497571229">전체 커리큘럼 블로그</a>
@@ -1136,6 +1156,7 @@ body[data-tab="academy"] .main{
   <div class="dock" id="ctaDock" hidden>
     <a class="btn wide" href="https://naver.me/xLNXRlUr">수강 문의 폼</a>
     <a class="btn ghost" href="tel:010-7682-6287">전화 문의</a>
+    <a class="btn ghost" href="sms:010-7682-6287">문자 문의</a>
   </div>
 
   <!-- tabbar -->

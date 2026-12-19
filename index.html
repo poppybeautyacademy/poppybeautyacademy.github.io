@@ -663,9 +663,10 @@ section[id]{scroll-margin-top:72px}
   min-height:46px;border-radius:12px;font-size:13.5px;font-weight:650;letter-spacing:-.01em;
   white-space:nowrap;padding:0 10px;
 }
-.dock .primary{background:var(--btn-bg);color:var(--btn-fg);flex:1.25}
-.dock .tel{border:1px solid var(--btn-ghost-border);color:var(--fg)}
-.dock .tel .num{font-variant-numeric:tabular-nums;letter-spacing:.01em;font-weight:600}
+.dock .primary{background:var(--btn-bg);color:var(--btn-fg);flex:1.15}
+.dock .tel,.dock .sms{border:1px solid var(--btn-ghost-border);color:var(--fg)}
+.dock .tel{flex:1.15;padding:0 6px}
+.dock .tel .num{font-variant-numeric:tabular-nums;letter-spacing:0;font-weight:600;font-size:12.5px}
 @media (min-width:820px){.dock{display:none}}
 @media (max-width:819px){
   body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
@@ -735,10 +736,10 @@ noscript .noscript-note{
         <p class="hero-kor">파피뷰티</p>
         <p class="hero-lead">
           대구 동구 속눈썹펌 전문샵이자 전국구 아카데미입니다.
-          눈매학·롯드학·펌제학·모발학까지 이론과 실전을 모두 다루며, 원데이 클래스부터 특허등록 기술 강사반까지 교육합니다.
+          눈매학·롯드학·펌제학·모발학까지 이론과 실전을 모두 다루며, 원데이 클래스부터 특허출원 기술 강사반까지 교육합니다.
         </p>
         <ul class="badges">
-          <li>특허등록 무롯드 기술</li>
+          <li>특허출원 무롯드 기술</li>
           <li>눈매학 · 롯드학 · 펌제학 · 모발학</li>
           <li class="rate">
             <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.6 9.4l6.5-.9z"/></svg>
@@ -747,6 +748,7 @@ noscript .noscript-note{
         </ul>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">아카데미 수강 문의</a>
+          <a class="btn btn-ghost" href="sms:010-7682-6287">문자 문의</a>
           <a class="btn btn-ghost" href="https://m.place.naver.com/place/1451800954/home" target="_blank" rel="noopener">네이버 플레이스 예약</a>
         </div>
         <div class="link-row">
@@ -764,7 +766,7 @@ noscript .noscript-note{
         <div>
           <p class="sec-index"><b>01</b> Academy</p>
           <h2>아카데미 과정</h2>
-          <p class="sec-sub">원데이 클래스부터 특허기술 강사반까지. 과정을 골라 내용을 확인하고 바로 문의하실 수 있습니다.</p>
+          <p class="sec-sub">원데이 클래스부터 특허출원 기술 강사반까지. 과정을 골라 내용을 확인하고 바로 문의하실 수 있습니다.</p>
         </div>
         <a class="sec-head-link" href="https://blog.naver.com/ppooa79/224497571229" target="_blank" rel="noopener">전체 커리큘럼 블로그 <span aria-hidden="true">↗</span></a>
       </div>
@@ -782,7 +784,7 @@ noscript .noscript-note{
             <span class="t">재수강반</span><span class="n">03</span>
           </button>
           <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">
-            <span class="t">특허기술 강사반</span><span class="n">04</span>
+            <span class="t">특허출원 기술 강사반</span><span class="n">04</span>
           </button>
           <button class="tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1">
             <span class="t">세미나</span><span class="n">05</span>
@@ -829,8 +831,8 @@ noscript .noscript-note{
 
           <article class="panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" tabindex="0" hidden>
             <p class="panel-label">Instructor Class</p>
-            <h3>특허기술 강사반</h3>
-            <p><strong>무롯드 특허등록 기술</strong>과 교육 커리큘럼을 함께 다루는 강사 양성 과정입니다.</p>
+            <h3>특허출원 기술 강사반</h3>
+            <p><strong>무롯드 특허출원 기술</strong>과 교육 커리큘럼을 함께 다루는 강사 양성 과정입니다.</p>
             <p class="panel-meta"><span>수강 문의 상시 접수</span><span>네이버 폼</span><span>전화</span></p>
             <div class="panel-cta">
               <a class="btn-on-dark" href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">강사반 문의</a>
@@ -959,7 +961,7 @@ noscript .noscript-note{
           </ul>
           <div class="treat-foot">
             <a class="link-inline" href="https://m.place.naver.com/place/1451800954/home" target="_blank" rel="noopener">네이버 플레이스에서 예약 <span aria-hidden="true">↗</span></a>
-            <span class="note">예약 · 문의 010-7682-6287</span>
+            <span class="note">예약 · 문의 010-7682-6287 (전화 · 문자)</span>
           </div>
         </div>
 
@@ -1007,6 +1009,7 @@ noscript .noscript-note{
           <div class="visit-actions">
             <a class="btn btn-primary" href="https://m.place.naver.com/place/1451800954/home" target="_blank" rel="noopener">네이버 플레이스에서 보기</a>
             <a class="btn btn-ghost" href="tel:010-7682-6287">전화 문의</a>
+            <a class="btn btn-ghost" href="sms:010-7682-6287">문자 문의</a>
           </div>
         </div>
         <div class="visit-side">
@@ -1024,7 +1027,7 @@ noscript .noscript-note{
           <div class="visit-reserve">
             <p class="kicker">Reservation</p>
             <a class="tel" href="tel:010-7682-6287">010-7682-6287</a>
-            <p class="note">전화 또는 네이버 플레이스로 예약하실 수 있습니다.</p>
+            <p class="note">전화·문자 또는 네이버 플레이스로 예약·문의하실 수 있습니다.</p>
           </div>
         </div>
       </div>
@@ -1051,7 +1054,7 @@ noscript .noscript-note{
           </h3>
           <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
             <div>
-              <p>네이버 폼으로 상시 접수합니다. 희망 과정 · 성함 · 연락처 · 지역 · 경력 · 희망 시기를 남겨 주시면 확인 후 안내드립니다. <a href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">수강 문의 폼 열기 ↗</a></p>
+              <p>네이버 폼으로 상시 접수합니다. 희망 과정 · 성함 · 연락처 · 지역 · 경력 · 희망 시기를 남겨 주시면 확인 후 안내드립니다. <a href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">수강 문의 폼 열기 ↗</a> 폼 작성이 어려우시면 <a href="sms:010-7682-6287">문자 010-7682-6287</a>로도 문의하실 수 있습니다.</p>
             </div>
           </div>
         </div>
@@ -1066,7 +1069,7 @@ noscript .noscript-note{
           </h3>
           <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
             <div>
-              <p>원데이 클래스, 창업반, 재수강반, 특허기술 강사반, 세미나가 있습니다. 과정별 설명은 <a href="#academy">아카데미 과정</a>에서 확인하실 수 있고, 전체 커리큘럼은 블로그에 정리해 두었습니다.</p>
+              <p>원데이 클래스, 창업반, 재수강반, 특허출원 기술 강사반, 세미나가 있습니다. 과정별 설명은 <a href="#academy">아카데미 과정</a>에서 확인하실 수 있고, 전체 커리큘럼은 블로그에 정리해 두었습니다.</p>
             </div>
           </div>
         </div>
@@ -1081,7 +1084,7 @@ noscript .noscript-note{
           </h3>
           <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
             <div>
-              <p>네이버 플레이스에서 예약하시거나 전화로 문의해 주세요. <a href="https://m.place.naver.com/place/1451800954/home" target="_blank" rel="noopener">플레이스 예약 ↗</a> · <a href="tel:010-7682-6287">010-7682-6287</a></p>
+              <p>네이버 플레이스에서 예약하시거나 전화·문자로 문의해 주세요. <a href="https://m.place.naver.com/place/1451800954/home" target="_blank" rel="noopener">플레이스 예약 ↗</a> · <a href="tel:010-7682-6287">010-7682-6287</a> · <a href="sms:010-7682-6287">문자 010-7682-6287</a></p>
             </div>
           </div>
         </div>
@@ -1150,6 +1153,7 @@ noscript .noscript-note{
         <div class="f-info">
           <span>대구 동구 반야월로28길 63, 2층</span>
           <a href="tel:010-7682-6287">010-7682-6287</a>
+          <a href="sms:010-7682-6287">문자 문의</a>
           <span>월–토 10:00 – 20:00</span>
           <span>일요일 정기휴무</span>
         </div>
@@ -1161,6 +1165,7 @@ noscript .noscript-note{
 
 <div class="dock" aria-label="빠른 문의">
   <a class="primary" href="https://naver.me/xLNXRlUr" target="_blank" rel="noopener">수강 문의</a>
+  <a class="sms" href="sms:010-7682-6287">문자 문의</a>
   <a class="tel" href="tel:010-7682-6287"><span class="num">010-7682-6287</span></a>
 </div>
 
