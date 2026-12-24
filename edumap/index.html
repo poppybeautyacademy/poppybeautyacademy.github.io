@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FAF8FB">
 <meta property="og:title" content="POPPY PEOPLE EDU MAP">
-<meta property="og:description" content="2027 시즌 파피피플 교육·세미나 일정 5건 — 온라인 2 · 대구/광주 3 · 문의 010-7682-6287">
+<meta property="og:description" content="2027 시즌 파피피플 교육·세미나 일정 4건 — 온라인 2 · 대구 2 · 문의 010-7682-6287">
 <meta property="og:type" content="website">
 <title>POPPY PEOPLE EDU MAP</title>
 <style>
@@ -719,9 +719,9 @@
     <h1 class="wordmark"><span>POPPY PEOPLE</span><span class="l2">EDU MAP</span></h1>
     <p class="tagline">700+ 원장님과 함께하는 교육 플랫폼</p>
     <ul class="facts">
-      <li><b>05</b><span>세션</span></li>
+      <li><b>04</b><span>세션</span></li>
       <li><b>02</b><span>온라인</span></li>
-      <li><b>03</b><span>오프라인</span></li>
+      <li><b>02</b><span>오프라인</span></li>
     </ul>
   </header>
 
@@ -784,14 +784,13 @@
         <button class="chip" data-region="all" aria-pressed="true">전체</button>
         <button class="chip" data-region="온라인" aria-pressed="false">온라인</button>
         <button class="chip" data-region="대구" aria-pressed="false">대구</button>
-        <button class="chip" data-region="광주" aria-pressed="false">광주</button>
       </div>
     </div>
   </nav>
 
   <div class="listhead">
     <h2 id="scope">전체 일정</h2>
-    <span class="n" id="count" aria-live="polite">05 SESSIONS</span>
+    <span class="n" id="count" aria-live="polite">04 SESSIONS</span>
   </div>
   <p class="hint">카드를 누르면 시간·참가비·문의 안내가 열립니다.</p>
 
@@ -872,21 +871,6 @@
       note:"참여 방법과 준비 사항은 파피피플 단톡방 공지로 안내드립니다. 12월 이벤트 3개 이상 구매자 대상 교육입니다."
     },
     {
-      id:"e3", month:1, region:"광주", date:"01.17", iso:"2027-01-17", dow:"일요일",
-      title:"2027 뷰티 트렌드 세미나", co:"글로벌대한뷰티기술교육협회 주최", mTitle:"2027 뷰티 트렌드 세미나 in 광주",
-      sub:"오후 1시 – 8시 · 애니메 연장 · 립타투 · 미니타투 · 마케팅",
-      fee:"참가비 2만원",
-      spec:[["일시","2027년 1월 17일 일요일|오후 1시 – 8시 [[(13:00–20:00)]]"],
-            ["장소","광주 (상세 위치는 아래 안내 블로그 확인)"],
-            ["주최","글로벌대한뷰티기술교육협회"],
-            ["참가비","2만원"]],
-      label:"Curriculum",
-      topics:["애니메 연장","입술 — 맑은 립타투","미니타투","선택받는 뷰티샵의 마케팅 전략"],
-      applyUrl:"https://naver.me/GhwTm00s",
-      infoUrl:"https://m.blog.naver.com/eihwaz_official/224485013940",
-      note:"상세 장소와 안내는 아래 블로그에서 확인하시고, 신청 폼으로 바로 접수해 주세요."
-    },
-    {
       id:"e4", month:1, region:"대구", date:"01.24", iso:"2027-01-24", dow:"일요일",
       title:"속눈썹펌 세미나", co:"onesome뷰티 × poppy뷰티 · 글로벌대한뷰티기술교육협회 주최", mTitle:"속눈썹펌 세미나",
       sub:"오후 1시 – 4시 · 알고 나면 달라지는 속눈썹펌의 기본 10가지",
@@ -955,7 +939,7 @@
     var sm = sessionStorage.getItem("edu.month");
     var sr = sessionStorage.getItem("edu.region");
     if(sm === "all" || sm === "1" || sm === "2") state.month = sm;
-    if(["all","온라인","대구","광주"].indexOf(sr) > -1) state.region = sr;
+    if(["all","온라인","대구"].indexOf(sr) > -1) state.region = sr;
   }catch(e){}
 
   function save(){
