@@ -15,19 +15,19 @@
 <meta property="og:url" content="https://poppybeautyacademy.github.io/gkeb/">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="GKEB · 글로벌대한뷰티기술교육협회">
-<meta property="og:title" content="GKEB EDU MAP · 협회 세미나·교육 일정 3건">
-<meta property="og:description" content="01.10 협회 본부 마케팅 세미나 · 01.24 대구 속눈썹펌 · 02.20 목·어깨 통증관리 — 협회 공식 일정과 입회·신청 링크를 카드 한 장에.">
-<meta property="og:image" content="https://poppybeautyacademy.github.io/gkeb/assets/og-cover.png">
-<meta property="og:image:secure_url" content="https://poppybeautyacademy.github.io/gkeb/assets/og-cover.png">
+<meta property="og:title" content="2027 GKEB 협회 입회 · 신규 이사진 모집 (D-3)">
+<meta property="og:description" content="12.31 마감! 신규 이사진 모집: 재무 · 속눈썹 연장 · 속눈썹펌 · 네일. 2027.01.01부터 입회비 인상 — 지부 100→150만 원 · 지회 150→200만 원 · 지사 변동 없음.">
+<meta property="og:image" content="https://poppybeautyacademy.github.io/gkeb/recruit-2027.png">
+<meta property="og:image:secure_url" content="https://poppybeautyacademy.github.io/gkeb/recruit-2027.png">
 <meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="GKEB EDU MAP · 글로벌대한뷰티기술교육협회 공식 로고와 세미나·교육 일정">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta property="og:image:alt" content="2027 GKEB 협회 입회 · 신규 이사진 모집 포스터 — D-3 · 12월 31일 기존 입회비 마감">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://poppybeautyacademy.github.io/gkeb/assets/og-cover.png">
-<meta name="twitter:image:alt" content="GKEB EDU MAP · 글로벌대한뷰티기술교육협회 세미나·교육 일정">
-<meta name="twitter:title" content="GKEB EDU MAP · 협회 세미나·교육 일정 3건">
-<meta name="twitter:description" content="01.10 협회 본부 · 01.24 대구 · 02.20 — GKEB 공식 세미나 일정과 입회·신청 링크.">
+<meta name="twitter:image" content="https://poppybeautyacademy.github.io/gkeb/recruit-2027.png">
+<meta name="twitter:image:alt" content="2027 GKEB 협회 입회 · 신규 이사진 모집 포스터 — D-3 · 12월 31일 기존 입회비 마감">
+<meta name="twitter:title" content="2027 GKEB 협회 입회 · 신규 이사진 모집 (D-3)">
+<meta name="twitter:description" content="12.31 마감! 신규 이사진 모집: 재무 · 속눈썹 연장 · 속눈썹펌 · 네일. 2027.01.01부터 지부 100→150만 원 · 지회 150→200만 원 · 지사 변동 없음.">
 <style>
   :root{
     --bg:#FBF8F3;
@@ -142,12 +142,222 @@
   .wrap{
     max-width:1000px;
     margin:0 auto;
-    padding:calc(env(safe-area-inset-top, 0px) + 96px) 20px calc(env(safe-area-inset-bottom, 0px) + 56px);
+    padding:calc(env(safe-area-inset-top, 0px) + 14px) 20px calc(env(safe-area-inset-bottom, 0px) + 56px);
+  }
+
+  /* ── 2027 모집 히어로 ──────────────────────────── */
+  .hero{
+    position:relative;
+    padding:16px 16px 15px;
+    border:1px solid var(--esp-border);
+    border-radius:4px;
+    background:var(--esp-bg);
+    box-shadow:var(--shadow);
+    color:var(--esp-ink);
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;
+    right:-70px;top:-96px;
+    width:230px;height:230px;
+    border:1px solid var(--esp-ring);
+    border-radius:50%;
+    pointer-events:none;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;
+    right:-16px;top:-42px;
+    width:140px;height:140px;
+    border:1px solid var(--esp-ring);
+    border-radius:50%;
+    pointer-events:none;
+    opacity:.7;
+  }
+  .hero > *{position:relative;z-index:1}
+  .hero-brand{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    margin:0;
+    min-width:0;
+  }
+  .hero-brand img{
+    flex:0 0 auto;
+    display:block;
+    height:30px;
+    width:auto;
+  }
+  .hero-brand span{
+    min-width:0;
+    font-size:9.5px;
+    font-weight:700;
+    line-height:1.45;
+    letter-spacing:.14em;
+    color:var(--esp-muted);
+    word-break:keep-all;
+  }
+  .hero-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    margin:12px 0 0;
+    padding:5px 10px 5px 9px;
+    border-radius:2px;
+    background:var(--orange);
+    color:#1A1715;
+    font-size:11.5px;
+    font-weight:800;
+    line-height:1.2;
+    letter-spacing:.02em;
+    white-space:nowrap;
+    font-variant-numeric:tabular-nums;
+  }
+  .hero-badge i{
+    display:block;
+    flex:0 0 auto;
+    width:6px;height:6px;
+    border-radius:50%;
+    background:#1A1715;
+  }
+  .hero-title{
+    margin:10px 0 0;
+    font-size:clamp(21px, 6.1vw, 30px);
+    font-weight:800;
+    line-height:1.24;
+    letter-spacing:-.015em;
+    color:var(--esp-ink);
+    word-break:keep-all;
+  }
+  .hero-title .dot{color:var(--esp-accent);font-weight:600}
+  .hero-title em{font-style:normal;color:var(--esp-accent);white-space:nowrap}
+  .hero-info{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    margin-top:11px;
+  }
+  .hero-info p{
+    position:relative;
+    margin:0;
+    padding-left:11px;
+    font-size:12.5px;
+    line-height:1.48;
+    letter-spacing:-.005em;
+    color:var(--esp-ink);
+    word-break:keep-all;
+  }
+  .hero-info p::before{
+    content:"";
+    position:absolute;
+    left:0;top:7px;
+    width:4px;height:4px;
+    background:var(--orange);
+  }
+  .hero-info b{
+    margin-right:5px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.04em;
+    color:var(--esp-accent);
+    white-space:nowrap;
+  }
+  .hero-info .nw{white-space:nowrap}
+  .hero-act{margin-top:13px}
+  .hero-cta{display:flex;flex-direction:column;gap:8px}
+  .hero-btn{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    min-height:48px;
+    padding:10px 12px 10px 16px;
+    border-radius:3px;
+    font-size:15px;
+    font-weight:800;
+    line-height:1.25;
+    letter-spacing:.01em;
+    text-decoration:none;
+    color:#1A1715;
+    word-break:keep-all;
+    transition:filter .16s ease, transform .12s ease;
+  }
+  .hero-btn:active{transform:scale(.995)}
+  .hero-btn.primary{background:var(--orange);border:1px solid var(--orange)}
+  .hero-btn.primary:hover{filter:brightness(1.05)}
+  .hero-btn.secondary{background:#FFF7EF;border:1px solid #FFF7EF}
+  .hero-btn.secondary:hover{background:#FFFFFF}
+  .hero-btn .go{
+    flex:0 0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:26px;height:26px;
+    border-radius:50%;
+    background:rgba(26,23,21,.12);
+  }
+  .hero-poster{
+    margin-top:10px;
+    border-top:1px solid var(--esp-link-line);
+  }
+  .hero-poster summary{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    padding:11px 2px 0;
+    font-size:12px;
+    font-weight:650;
+    letter-spacing:.02em;
+    color:var(--esp-muted);
+    cursor:pointer;
+    list-style:none;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .hero-poster summary::-webkit-details-marker{display:none}
+  .hero-poster summary::after{
+    content:"+";
+    display:block;
+    flex:0 0 auto;
+    width:22px;height:22px;
+    border:1px solid var(--esp-link-line);
+    border-radius:50%;
+    font-size:14px;
+    font-weight:600;
+    line-height:20px;
+    text-align:center;
+    color:var(--esp-accent);
+  }
+  .hero-poster[open] summary::after{content:"−"}
+  .hero-poster-body{
+    margin-top:10px;
+    padding:9px;
+    border:1px solid var(--esp-link-line);
+    border-radius:3px;
+    background:rgba(0,0,0,.24);
+  }
+  .hero-poster-body a{display:block;line-height:0}
+  .hero-poster-body img{
+    display:block;
+    width:100%;
+    max-width:340px;
+    height:auto;
+    margin:0 auto;
+    border-radius:2px;
+  }
+  .hero-poster-body p{
+    margin:8px 0 0;
+    font-size:10.5px;
+    line-height:1.5;
+    color:var(--esp-muted);
+    text-align:center;
   }
 
   /* ── 협회 마스트헤드 ───────────────────────────── */
   .mast{
     position:relative;
+    margin-top:12px;
     padding:22px 20px 20px;
     border-radius:3px;
     background:var(--mast-bg);
@@ -706,6 +916,10 @@
   /* ── 좁은 화면 ───────────────────────────────── */
   @media (max-width:360px){
     .wrap{padding-left:16px;padding-right:16px}
+    .hero{padding:14px 14px 13px}
+    .hero-btn{font-size:14.5px;padding-left:14px}
+    .hero-info p{font-size:11.5px}
+    .hero-info b{font-size:10.5px;margin-right:4px}
     .mast{padding:20px 16px 18px}
     .ev-btn{grid-template-columns:78px minmax(0,1fr) 10px;gap:0 10px;padding-right:8px}
     .stub .d{font-size:15.5px}
@@ -714,8 +928,22 @@
 
   /* ── 넓은 화면 ───────────────────────────────── */
   @media (min-width:880px){
-    .wrap{padding-top:calc(env(safe-area-inset-top, 0px) + 76px);padding-bottom:56px}
+    .wrap{padding-top:calc(env(safe-area-inset-top, 0px) + 28px);padding-bottom:56px}
+    .hero{padding:24px 30px 22px}
+    .hero-main{
+      display:grid;
+      grid-template-columns:minmax(0,1fr) 320px;
+      column-gap:40px;
+      align-items:center;
+    }
+    .hero-badge{margin-top:16px;font-size:12px}
+    .hero-title{margin-top:12px;font-size:33px}
+    .hero-info{margin-top:14px;gap:6px}
+    .hero-info p{font-size:13.5px}
+    .hero-act{margin-top:16px}
+    .hero-poster-body img{max-width:100%}
     .mast{
+      margin-top:16px;
       display:grid;
       grid-template-columns:minmax(0,1fr) minmax(220px, 268px);
       grid-template-areas:
@@ -969,13 +1197,43 @@
 <body>
 <main class="wrap">
 
+  <section class="hero" aria-labelledby="heroTitle">
+    <p class="hero-brand">
+      <img src="assets/gkeb-logo.png" width="28" height="30" alt="GKEB 글로벌대한뷰티기술교육협회 로고" decoding="async">
+      <span>GKEB · 글로벌대한뷰티기술교육협회</span>
+    </p>
+    <div class="hero-main">
+      <div class="hero-copy">
+        <p class="hero-badge"><i aria-hidden="true"></i>D-3 · 2026.12.31 기존 입회비 마감</p>
+        <h1 class="hero-title" id="heroTitle">2027 GKEB 협회 입회<span class="dot"> · </span><em>신규 이사진 모집</em></h1>
+        <div class="hero-info">
+          <p><b>신규 이사진</b><span class="nw">재무 ·</span> <span class="nw">속눈썹 연장 ·</span> <span class="nw">속눈썹펌 ·</span> <span class="nw">네일</span></p>
+          <p><b>2027.01.01 인상</b><span class="nw">지부 100→150만 원 ·</span> <span class="nw">지회 150→200만 원 ·</span> <span class="nw">지사 변동 없음</span></p>
+        </div>
+      </div>
+      <div class="hero-act">
+        <div class="hero-cta">
+          <a class="hero-btn primary" href="https://form.naver.com/response/5KUMLb1zKxvQdnyL3ZkSBA">정회원 입회 신청<span class="go" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span></a>
+          <a class="hero-btn secondary" href="https://form.naver.com/response/6ryE0TTbCZET1U28bKeWyQ">운영위원·이사진 신청<span class="go" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span></a>
+        </div>
+        <details class="hero-poster">
+          <summary>모집 포스터 이미지 보기</summary>
+          <div class="hero-poster-body">
+            <a href="recruit-2027.png"><img src="recruit-2027.png" width="1080" height="1350" alt="2027 GKEB 협회 입회 · 신규 이사진 모집 포스터 — D-3 · 12월 31일 기존 입회비 마감" loading="lazy" decoding="async"></a>
+            <p>이미지를 누르면 원본 크기로 열립니다.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <header class="mast">
     <div class="rules" aria-hidden="true"><i></i><i></i></div>
     <div class="mast-top">
       <picture><source srcset="assets/gkeb-logo.png" media="(prefers-color-scheme: dark)"><img class="crest-logo" src="assets/gkeb-logo-ink.png" width="53" height="58" alt="글로벌대한뷰티기술교육협회 GKEB 공식 로고" fetchpriority="high" decoding="async"></picture>
       <span class="mast-meta">EDUCATION &amp; SEMINAR PROGRAM<br><b>2026–2027 SEASON</b></span>
     </div>
-    <h1 class="title">EDU <span>MAP</span></h1>
+    <p class="title">EDU <span>MAP</span></p>
     <p class="assoc">글로벌대한뷰티기술교육협회 · GKEB</p>
     <p class="tagline">협회 공식 세미나 · 교육 일정</p>
     <ul class="facts">
@@ -1155,6 +1413,10 @@
 
 <noscript>
   <div style="max-width:1000px;margin:0 auto;padding:20px;font-size:13px;line-height:1.8;color:#2E2621">
+    <b>2027 GKEB 협회 입회 · 신규 이사진 모집</b> (D-3 · 2026.12.31 기존 입회비 마감)<br>
+    신규 이사진: 재무 · 속눈썹 연장 · 속눈썹펌 · 네일<br>
+    2027.01.01부터 입회비 인상: 지부 100→150만 원 · 지회 150→200만 원 · 지사 변동 없음<br>
+    정회원 입회 신청 — <a href="https://form.naver.com/response/5KUMLb1zKxvQdnyL3ZkSBA">신청 폼</a> · 운영위원·이사진 신청 — <a href="https://form.naver.com/response/6ryE0TTbCZET1U28bKeWyQ">신청 폼</a><br><br>
     <b>GKEB 협회 세미나 · 교육 일정</b><br>
     01.10(일) 10:00–13:00 · 뷰티샵 블로그 실전 마케팅 세미나 (협회 본부) — <a href="https://form.naver.com/response/AhTbc5pA8eA">신청 폼</a><br>
     01.24(일) 13:00–16:00 · 대구 속눈썹펌 기본 세미나 (참가비 2만 원 / 정회원 무료) — <a href="https://form.naver.com/response/COXQRszxMNr">신청 폼</a><br>
