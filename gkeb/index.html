@@ -1298,7 +1298,7 @@
   }
 
   /* ── 이미지 크게 보기 (라이트박스) ─────────────── */
-  .lb{
+  .promo-lb{
     position:fixed;
     inset:0;
     z-index:80;
@@ -1311,7 +1311,7 @@
     backdrop-filter:blur(4px);
     animation:fade .18s ease both;
   }
-  .lb[hidden]{display:none}
+  .promo-lb[hidden]{display:none}
   .lb-inner{
     position:relative;
     display:flex;
@@ -1387,7 +1387,7 @@
     white-space:nowrap;
   }
   @media (min-width:880px){
-    .lb{padding:24px}
+    .promo-lb{padding:24px}
     .lb-inner{max-width:560px}
     .lb-fig img{max-height:calc(100vh - 190px);max-height:calc(100dvh - 190px)}
     .lb-x{top:-4px;right:-46px}
@@ -1659,7 +1659,7 @@
   </div>
 </div>
 
-<div class="lb" id="lb" hidden>
+<div class="promo-lb" id="lb" hidden>
   <div class="lb-inner" role="dialog" aria-modal="true" aria-labelledby="lbCap" id="lbDialog">
     <button class="lb-x" id="lbClose" type="button" aria-label="이미지 크게 보기 닫기">
       <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 2.5l9 9M11.5 2.5l-9 9"/></svg>
