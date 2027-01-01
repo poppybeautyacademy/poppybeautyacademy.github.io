@@ -980,112 +980,6 @@
     .s-x{top:16px;right:16px}
   }
 
-  /* ── 2026 위생교육 바로가기 ──────────────────── */
-  .hyg{
-    margin-top:26px;
-    padding:18px 16px 15px;
-    border:1px solid var(--line);
-    border-radius:3px;
-    background:var(--paper);
-    box-shadow:var(--shadow-soft);
-  }
-  .hyg-eye{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    font-size:9px;
-    font-weight:700;
-    letter-spacing:.22em;
-    text-transform:uppercase;
-    color:var(--orange-ink);
-    white-space:nowrap;
-  }
-  .hyg-eye .rule{flex:1 1 auto;height:1px;min-width:10px;background:var(--orange);opacity:.45}
-  .hyg-title{
-    margin-top:10px;
-    font-size:15.5px;
-    font-weight:700;
-    line-height:1.35;
-    letter-spacing:-.005em;
-    color:var(--ink);
-    word-break:keep-all;
-  }
-  .hyg-sub{
-    margin-top:6px;
-    font-size:11.5px;
-    line-height:1.5;
-    color:var(--muted);
-    word-break:keep-all;
-  }
-  .hyg-sub b{color:var(--orange-ink);font-weight:650}
-  .hyg-list{margin-top:14px;display:flex;flex-direction:column;gap:7px}
-  .hyg-list li{display:flex;min-width:0}
-  .hyg-link{
-    flex:1 1 auto;
-    display:grid;
-    grid-template-columns:minmax(0,1fr) 12px;
-    align-items:center;
-    gap:10px;
-    padding:12px 13px;
-    border:1px solid var(--line);
-    border-left:2px solid var(--orange-line);
-    border-radius:2px;
-    background:var(--bg);
-    text-decoration:none;
-    transition:border-color .16s ease, background .16s ease, transform .12s ease;
-  }
-  .hyg-link:hover{border-color:var(--orange-line);border-left-color:var(--orange);background:var(--orange-soft)}
-  .hyg-link:active{transform:scale(.995)}
-  .hyg-b{min-width:0;display:block}
-  .hyg-t{
-    display:block;
-    font-size:13.5px;
-    font-weight:650;
-    line-height:1.32;
-    color:var(--ink);
-    word-break:keep-all;
-  }
-  .hyg-s{
-    display:block;
-    margin-top:4px;
-    font-size:11.5px;
-    line-height:1.45;
-    color:var(--muted);
-    word-break:keep-all;
-  }
-  .hyg-d{
-    display:block;
-    margin-top:5px;
-    font-size:11px;
-    font-weight:650;
-    line-height:1.4;
-    color:var(--orange-ink);
-    word-break:keep-all;
-  }
-  .hyg-note{
-    margin-top:12px;
-    padding-top:10px;
-    border-top:1px solid var(--line-2);
-    font-size:10.5px;
-    line-height:1.55;
-    color:var(--muted);
-    word-break:keep-all;
-  }
-  @media (max-width:360px){
-    .hyg{padding:16px 14px 13px}
-    .hyg-title{font-size:14.5px}
-    .hyg-t{font-size:13px}
-    .hyg-link{padding:11px 12px}
-  }
-  @media (min-width:880px){
-    .hyg{margin-top:28px;padding:21px 24px 19px}
-    .hyg-title{font-size:17px}
-    .hyg-sub{font-size:12px}
-    .hyg-list{margin-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:9px}
-    .hyg-link{padding:13px 14px}
-    .hyg-t{font-size:14px}
-  }
-
   /* ── 협회 입회 안내 ──────────────────────────── */
   .join{
     position:relative;
@@ -1491,53 +1385,6 @@
     </ul>
   </header>
 
-  <section class="hyg" aria-labelledby="hygTitle">
-    <p class="hyg-eye"><span class="t">2026 Sanitary Training</span><span class="rule" aria-hidden="true"></span></p>
-    <h2 class="hyg-title" id="hygTitle">2026 미용업 공중위생교육 바로가기</h2>
-    <p class="hyg-sub"><b>12월 31일까지 연 1회 의무 이수</b> · 영업신고 업종 확인</p>
-    <ul class="hyg-list">
-      <li>
-        <a class="hyg-link" href="https://edu.kmakeup.or.kr/">
-          <span class="hyg-b">
-            <span class="hyg-t">메이크업·속눈썹</span>
-            <span class="hyg-s">한국메이크업미용사회 · 화장·분장 / 종합미용업</span>
-            <span class="hyg-d">2026 속눈썹 과정 · 12/31 18:30 마감</span>
-          </span>
-          <span class="chev" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="hyg-link" href="http://kocea.sanitary.or.kr/">
-          <span class="hyg-b">
-            <span class="hyg-t">피부미용업</span>
-            <span class="hyg-s">한국피부미용사회중앙회</span>
-            <span class="hyg-d">2026 최종 차수 · 12/27 23:59 마감</span>
-          </span>
-          <span class="chev" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="hyg-link" href="https://aihair.co.kr/">
-          <span class="hyg-b">
-            <span class="hyg-t">일반(헤어)·피부·네일·종합</span>
-            <span class="hyg-s">대한미용사회중앙회</span>
-          </span>
-          <span class="chev" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span>
-        </a>
-      </li>
-      <li>
-        <a class="hyg-link" href="https://www.knail.org/lms">
-          <span class="hyg-b">
-            <span class="hyg-t">네일미용업</span>
-            <span class="hyg-s">대한네일미용사회</span>
-          </span>
-          <span class="chev" aria-hidden="true"><svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l5 5-5 5"/></svg></span>
-        </a>
-      </li>
-    </ul>
-    <p class="hyg-note">영업신고증 업종과 같은 기관에서 이수 후 수료증을 출력할 수 있습니다.</p>
-  </section>
-
   <section class="join" aria-labelledby="joinTitle">
     <p class="join-eye"><span class="t">GKEB Membership</span><span class="rule" aria-hidden="true"></span></p>
     <h2 class="join-title" id="joinTitle">협회 입회 안내</h2>
@@ -1686,11 +1533,6 @@
     01.10(일) 10:00–13:00 · 뷰티샵 블로그 실전 마케팅 세미나 (협회 본부) — <a href="https://form.naver.com/response/AhTbc5pA8eA">신청 폼</a><br>
     01.24(일) 13:00–16:00 · 대구 속눈썹펌 기본 세미나 (참가비 2만 원 / 정회원 무료) — <a href="https://form.naver.com/response/COXQRszxMNr">신청 폼</a><br>
     02.20(토) 10:00–16:00 · 목·어깨 통증관리 실전 세미나 (장소 추후 공지) — <a href="https://form.naver.com/response/178XuNHHemK">신청 폼</a><br><br>
-    <b>2026 미용업 공중위생교육</b> (12월 31일까지 연 1회 의무 이수 · 영업신고 업종 확인)<br>
-    메이크업·속눈썹 (한국메이크업미용사회) — <a href="https://edu.kmakeup.or.kr/">edu.kmakeup.or.kr</a> (12/31 18:30 마감)<br>
-    피부미용업 (한국피부미용사회중앙회) — <a href="http://kocea.sanitary.or.kr/">kocea.sanitary.or.kr</a> (12/27 23:59 마감)<br>
-    일반(헤어)·피부·네일·종합 (대한미용사회중앙회) — <a href="https://aihair.co.kr/">aihair.co.kr</a><br>
-    네일미용업 (대한네일미용사회) — <a href="https://www.knail.org/lms">knail.org/lms</a><br><br>
     <b>협회 입회 안내</b><br>
     정회원 신청서 — <a href="https://form.naver.com/response/5KUMLb1zKxvQdnyL3ZkSBA">신청 폼</a><br>
     운영위원 신청서 — <a href="https://form.naver.com/response/6ryE0TTbCZET1U28bKeWyQ">신청 폼</a>
