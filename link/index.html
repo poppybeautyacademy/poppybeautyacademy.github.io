@@ -193,6 +193,78 @@ button.card{
   word-break:keep-all;
 }
 
+/* ---------- poster grid ---------- */
+.poster-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.poster-card{
+  display:block;
+  width:100%;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:16px;
+  overflow:hidden;
+  background:var(--card);
+  box-shadow:var(--shadow);
+  color:inherit;
+  font:inherit;
+  text-align:center;
+  text-decoration:none;
+  cursor:pointer;
+  -webkit-appearance:none;
+  appearance:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .16s ease, box-shadow .16s ease;
+}
+.poster-card:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-hover);
+}
+.poster-card:active{
+  transform:scale(.985);
+  box-shadow:0 1px 4px rgba(36,30,40,.09);
+}
+.poster-card:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+.poster-img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:4/5;
+  object-fit:contain;
+  background:#141416;
+}
+.poster-label{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+  padding:10px 8px 12px;
+  text-align:center;
+}
+.poster-label .pt{
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:-.03em;
+  line-height:1.3;
+  color:var(--ink);
+  word-break:keep-all;
+}
+.poster-label .ps{
+  font-size:11.5px;
+  font-weight:500;
+  letter-spacing:-.01em;
+  line-height:1.35;
+  color:var(--muted);
+  word-break:keep-all;
+}
+
 /* ---------- divider ---------- */
 .dots{
   display:flex;
@@ -430,8 +502,8 @@ html.modal-open,html.modal-open body{overflow:hidden}
   .grab{display:none}
 }
 @media (prefers-reduced-motion:reduce){
-  .card{transition:none}
-  .card:hover,.card:active{transform:none}
+  .card,.poster-card{transition:none}
+  .card:hover,.card:active,.poster-card:hover,.poster-card:active{transform:none}
   .modal,.sheet,.act,.close{transition:none}
   .sheet{transform:none}
   .act:active{transform:none}
@@ -492,20 +564,22 @@ html.modal-open,html.modal-open body{overflow:hidden}
         <span class="s"><span class="nw">래쉬애딕트·아이원잇</span> <span class="nw">1개 이상 구매자 · 카톡 안내</span></span>
       </span>
     </a>
-    <a class="card" href="https://pf.kakao.com/_WxiLTG/chat">
-      <img class="thumb" src="img/serum-order-thumb.jpg?v=20270102" width="60" height="60" alt="" decoding="async">
-      <span class="txt">
-        <span class="t">영양제 구매 신청 바로가기</span>
-        <span class="s">래쉬애딕트 · 아이원잇 구매 문의 <span class="nw">(카톡)</span></span>
-      </span>
-    </a>
-    <button type="button" class="card" id="dealerOpen" aria-haspopup="dialog" aria-controls="dealerModal" aria-expanded="false">
-      <img class="thumb" src="img/dealer-thumb.jpg?v=20270102c" width="60" height="60" alt="" decoding="async">
-      <span class="txt">
-        <span class="t">래쉬애딕트 판매점 신청하기</span>
-        <span class="s">판매점 취급 · 입점 상담 신청 <span class="nw">(카톡)</span></span>
-      </span>
-    </button>
+    <div class="poster-grid">
+      <a class="poster-card" href="https://pf.kakao.com/_WxiLTG/chat">
+        <img class="poster-img" src="img/poster-serum-order.jpg?v=20270102" width="640" height="800" alt="속눈썹영양제 래쉬애딕트 · 아이원잇 구매문의" decoding="async">
+        <span class="poster-label">
+          <span class="pt">영양제 구매 신청</span>
+          <span class="ps">카톡 바로가기</span>
+        </span>
+      </a>
+      <button type="button" class="poster-card" id="dealerOpen" aria-haspopup="dialog" aria-controls="dealerModal" aria-expanded="false">
+        <img class="poster-img" src="img/poster-dealer.jpg?v=20270102" width="640" height="800" alt="속눈썹영양제 래쉬애딕트 판매점 입점 문의" decoding="async">
+        <span class="poster-label">
+          <span class="pt">판매점 입점 신청</span>
+          <span class="ps">신청서 열기</span>
+        </span>
+      </button>
+    </div>
   </nav>
 
   <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
