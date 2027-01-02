@@ -43,7 +43,7 @@
       "url": "https://poppybeautyacademy.github.io/"
     },
     "sameAs": [
-      "https://blog.naver.com/ppooa79",
+      "https://m.blog.naver.com/poppy1349",
       "https://m.place.naver.com/place/1451800954/home"
     ]
   }
@@ -146,6 +146,17 @@ body{
   outline:2px solid var(--accent);
   outline-offset:2px;
 }
+button.card{
+  width:100%;
+  margin:0;
+  border:0;
+  font:inherit;
+  color:inherit;
+  text-align:left;
+  cursor:pointer;
+  -webkit-appearance:none;
+  appearance:none;
+}
 .thumb{
   width:60px;
   height:60px;
@@ -212,16 +223,208 @@ body{
   overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
 }
 
+/* ---------- dealer modal ---------- */
+html.modal-open,html.modal-open body{overflow:hidden}
+.modal{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  background:rgba(26,21,30,.52);
+  -webkit-backdrop-filter:blur(3px);
+  backdrop-filter:blur(3px);
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .2s ease, visibility 0s linear .24s;
+}
+.modal.is-open{
+  opacity:1;
+  visibility:visible;
+  transition:opacity .2s ease;
+}
+.sheet{
+  position:relative;
+  width:100%;
+  max-width:480px;
+  max-height:calc(100svh - 16px);
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  background:#FFFFFF;
+  border-radius:24px 24px 0 0;
+  padding:10px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -18px 50px -18px rgba(26,21,30,.45);
+  transform:translateY(24px);
+  transition:transform .26s cubic-bezier(.22,.8,.24,1);
+}
+.modal.is-open .sheet{transform:none}
+.sheet:focus{outline:none}
+.grab{
+  width:40px;height:4px;border-radius:4px;
+  background:rgba(36,30,40,.14);
+  margin:0 auto 12px;
+}
+.sheet-head{display:flex;align-items:flex-start;gap:12px}
+.sheet-head h2{
+  margin:0;
+  flex:1;
+  font-size:18px;
+  font-weight:800;
+  letter-spacing:-.03em;
+  line-height:1.35;
+  color:var(--ink);
+  word-break:keep-all;
+}
+.sub{
+  margin:6px 0 0;
+  font-size:12.5px;
+  font-weight:500;
+  letter-spacing:-.01em;
+  line-height:1.5;
+  color:var(--muted);
+  word-break:keep-all;
+}
+.close{
+  flex:none;
+  width:34px;height:34px;
+  margin:-2px -6px 0 0;
+  display:flex;align-items:center;justify-content:center;
+  border:0;border-radius:50%;
+  background:#F3F0EC;
+  color:rgba(36,30,40,.62);
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:background .15s ease,color .15s ease;
+}
+.close:hover{background:#EAE5DF;color:var(--ink)}
+.close:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.close svg{width:16px;height:16px;display:block}
+.dform{margin-top:16px;display:flex;flex-direction:column;gap:11px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{
+  display:flex;align-items:baseline;gap:2px;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:-.015em;
+  color:rgba(36,30,40,.84);
+}
+.field .req{color:var(--accent);font-weight:800}
+.field .opt{font-size:11px;font-weight:600;color:rgba(36,30,40,.38);margin-left:3px}
+.field input{
+  width:100%;
+  height:48px;
+  padding:0 14px;
+  border:1px solid rgba(36,30,40,.14);
+  border-radius:12px;
+  background:#FBFAF8;
+  color:var(--ink);
+  font:inherit;
+  font-size:16px;
+  font-weight:500;
+  letter-spacing:-.01em;
+  -webkit-appearance:none;
+  appearance:none;
+  transition:border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.field input::placeholder{color:rgba(36,30,40,.30);font-weight:400}
+.field input:focus{
+  outline:none;
+  border-color:var(--accent);
+  background:#FFFFFF;
+  box-shadow:0 0 0 3px rgba(117,94,133,.16);
+}
+.field.invalid input{border-color:#C2453C;background:#FFF9F8}
+.field.invalid input:focus{box-shadow:0 0 0 3px rgba(194,69,60,.14)}
+.err{
+  display:none;
+  margin:0;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:-.01em;
+  line-height:1.4;
+  color:#B23A31;
+}
+.field.invalid .err{display:block}
+.actions{margin-top:18px;display:flex;flex-direction:column;gap:9px}
+.act{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  width:100%;min-height:50px;padding:0 16px;
+  border:0;border-radius:14px;
+  font:inherit;
+  font-size:15.5px;
+  font-weight:700;
+  letter-spacing:-.02em;
+  text-decoration:none;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, background .16s ease, border-color .16s ease, color .16s ease;
+}
+.act:active{transform:scale(.985)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act svg{flex:none;width:18px;height:18px;display:block}
+.act-sms{background:var(--accent);color:#FFFFFF;box-shadow:0 10px 20px -12px rgba(117,94,133,.95)}
+.act-sms:hover{background:#68527A}
+.act-copy{background:#FFFFFF;color:var(--accent);border:1px solid rgba(117,94,133,.32)}
+.act-copy:hover{background:#F8F5FA}
+.act-copy .ic-check{display:none}
+.act-copy.done{background:#EAF6EE;border-color:#6ABF8C;color:#1E7A45}
+.act-copy.done .ic-copy{display:none}
+.act-copy.done .ic-check{display:block}
+.act-kakao{background:#FEE500;color:#191600}
+.act-kakao:hover{background:#F6DC00}
+.status{
+  display:none;
+  margin:3px 0 0;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:-.01em;
+  line-height:1.5;
+  text-align:center;
+  color:#1E7A45;
+  word-break:keep-all;
+}
+.status.show{display:block}
+.status.error{color:#B23A31}
+.manual{margin-top:2px}
+.manual p{
+  margin:0 0 6px;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:-.01em;
+  line-height:1.45;
+  color:#B23A31;
+}
+.manual textarea{
+  width:100%;
+  padding:10px 12px;
+  border:1px solid rgba(36,30,40,.14);
+  border-radius:12px;
+  background:#FBFAF8;
+  color:var(--ink);
+  font:inherit;
+  font-size:13.5px;
+  line-height:1.55;
+  resize:none;
+}
+
 @media (min-width:600px){
   .page{padding-top:60px;padding-bottom:56px}
   .profile{padding-bottom:34px}
   .profile h1{font-size:20px}
   .list{gap:13px}
   .card{padding:14px 20px 14px 14px}
+  .modal{align-items:center;padding:24px}
+  .sheet{max-width:440px;border-radius:24px;padding:22px 24px 24px;max-height:calc(100svh - 48px);box-shadow:0 30px 70px -24px rgba(26,21,30,.5)}
+  .grab{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   .card{transition:none}
   .card:hover,.card:active{transform:none}
+  .modal,.sheet,.act,.close{transition:none}
+  .sheet{transform:none}
+  .act:active{transform:none}
 }
 </style>
 </head>
@@ -286,13 +489,13 @@ body{
         <span class="s">래쉬애딕트 · 아이원잇 구매 문의 <span class="nw">(카톡)</span></span>
       </span>
     </a>
-    <a class="card" href="https://pf.kakao.com/_WxiLTG/chat">
+    <button type="button" class="card" id="dealerOpen" aria-haspopup="dialog" aria-controls="dealerModal" aria-expanded="false">
       <img class="thumb" src="img/dealer.svg" width="60" height="60" alt="" decoding="async">
       <span class="txt">
         <span class="t">래쉬애딕트 판매점 신청하기</span>
         <span class="s">판매점 취급 · 입점 상담 신청 <span class="nw">(카톡)</span></span>
       </span>
-    </a>
+    </button>
   </nav>
 
   <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -328,7 +531,7 @@ body{
   <!-- 4. 블로그 · 소개 -->
   <h2 class="sr-only">블로그 · 소개</h2>
   <nav class="list" aria-label="블로그 · 소개">
-    <a class="card" href="https://blog.naver.com/ppooa79">
+    <a class="card" href="https://m.blog.naver.com/poppy1349">
       <img class="thumb" src="img/blog.jpg" width="60" height="60" alt="" decoding="async">
       <span class="txt">
         <span class="t">파피뷰티 공식 네이버 블로그</span>
@@ -346,6 +549,268 @@ body{
 
   <p class="foot">© 2027 파피뷰티 아카데미 · 대구광역시 동구</p>
 </main>
+
+<!-- 래쉬애딕트 판매점 입점 신청서 모달 -->
+<div class="modal" id="dealerModal" role="dialog" aria-modal="true" aria-labelledby="dealerTitle" aria-describedby="dealerSub">
+  <div class="sheet" role="document" tabindex="-1">
+    <div class="grab" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div>
+        <h2 id="dealerTitle">래쉬애딕트 판매점 입점 신청서</h2>
+        <p class="sub" id="dealerSub">아래 내용을 작성해 카카오톡이나 문자로 보내 주세요.</p>
+      </div>
+      <button type="button" class="close" id="dealerClose" aria-label="닫기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <form class="dform" id="dealerForm" novalidate>
+      <div class="field">
+        <label for="d-name">성함 <span class="req" aria-hidden="true">*</span></label>
+        <input id="d-name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="d-name-err">
+        <p class="err" id="d-name-err">성함을 입력해 주세요.</p>
+      </div>
+      <div class="field">
+        <label for="d-addr">샵주소 <span class="opt">선택</span></label>
+        <input id="d-addr" name="address" type="text" autocomplete="street-address">
+      </div>
+      <div class="field">
+        <label for="d-shop">점포명 <span class="req" aria-hidden="true">*</span></label>
+        <input id="d-shop" name="shop" type="text" autocomplete="organization" required aria-required="true" aria-describedby="d-shop-err">
+        <p class="err" id="d-shop-err">점포명을 입력해 주세요.</p>
+      </div>
+      <div class="field">
+        <label for="d-phone">핸드폰번호 <span class="req" aria-hidden="true">*</span></label>
+        <input id="d-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" aria-describedby="d-phone-err">
+        <p class="err" id="d-phone-err">핸드폰번호를 입력해 주세요.</p>
+      </div>
+      <div class="field">
+        <label for="d-insta">샵인스타계정 <span class="opt">선택</span></label>
+        <input id="d-insta" name="instagram" type="text" placeholder="@example" autocomplete="off" autocapitalize="none" spellcheck="false">
+      </div>
+      <div class="actions">
+        <a class="act act-sms" id="dealerSms" href="sms:010-3919-1349">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>문자로 바로 보내기</span>
+        </a>
+        <button type="button" class="act act-copy" id="dealerCopy">
+          <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15h-.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+          <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7"/></svg>
+          <span id="dealerCopyLabel">내용 복사하기</span>
+        </button>
+        <a class="act act-kakao" id="dealerKakao" href="https://pf.kakao.com/_WxiLTG/chat">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.9 3 2.8 6.2 2.8 10.2c0 2.6 1.7 4.8 4.4 6.1-.2.8-.7 2.8-.8 3.2 0 .1.1.2.2.1.2-.1 2.7-1.8 3.1-2.1.7.1 1.4.1 2.1.1 5.1 0 9.2-3.2 9.2-7.2S17.1 3 12 3z"/></svg>
+          <span>카카오톡 상담 열기</span>
+        </a>
+        <p class="status" id="dealerStatus" role="status" aria-live="polite"></p>
+      </div>
+      <div class="manual" id="dealerManual" hidden>
+        <p>복사가 자동으로 되지 않았어요. 아래 내용을 길게 눌러 복사해 주세요.</p>
+        <textarea id="dealerManualText" rows="6" readonly aria-label="신청서 내용"></textarea>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var modal=document.getElementById('dealerModal');
+  if(!modal) return;
+  var sheet=modal.querySelector('.sheet');
+  var openBtn=document.getElementById('dealerOpen');
+  var closeBtn=document.getElementById('dealerClose');
+  var form=document.getElementById('dealerForm');
+  var page=document.querySelector('main.page');
+  var fName=document.getElementById('d-name');
+  var fAddr=document.getElementById('d-addr');
+  var fShop=document.getElementById('d-shop');
+  var fPhone=document.getElementById('d-phone');
+  var fInsta=document.getElementById('d-insta');
+  var smsLink=document.getElementById('dealerSms');
+  var copyBtn=document.getElementById('dealerCopy');
+  var copyLabel=document.getElementById('dealerCopyLabel');
+  var statusEl=document.getElementById('dealerStatus');
+  var manual=document.getElementById('dealerManual');
+  var manualText=document.getElementById('dealerManualText');
+  var PHONE='010-3919-1349';
+  var open=false, copyTimer=null;
+
+  function val(el){ return el.value.trim(); }
+
+  function buildMessage(){
+    return [
+      '안녕하세요',
+      '래쉬애딕트 판매점 입점',
+      '',
+      '<신청서>',
+      '* 성함 : ' + val(fName),
+      '* 샵주소 : ' + val(fAddr),
+      '* 점포명 : ' + val(fShop),
+      '* 핸드폰번호 : ' + val(fPhone),
+      '* 샵인스타계정 : ' + val(fInsta)
+    ].join('\n');
+  }
+
+  function syncSms(){
+    smsLink.setAttribute('href', 'sms:' + PHONE + '?&body=' + encodeURIComponent(buildMessage()));
+  }
+
+  function resetCopyState(){
+    if(copyTimer){ clearTimeout(copyTimer); copyTimer=null; }
+    copyBtn.classList.remove('done');
+    copyLabel.textContent='내용 복사하기';
+    statusEl.className='status';
+    statusEl.textContent='';
+    manual.hidden=true;
+  }
+
+  function setStatus(msg, type){
+    statusEl.textContent=msg;
+    statusEl.className='status show' + (type==='error' ? ' error' : '');
+  }
+
+  function validate(){
+    var ok=true, first=null;
+    var rules=[[fName,'성함을 입력해 주세요.'],[fShop,'점포명을 입력해 주세요.'],[fPhone,'핸드폰번호를 입력해 주세요.']];
+    for(var i=0;i<rules.length;i++){
+      var el=rules[i][0];
+      var field=el.closest('.field');
+      var bad=!val(el);
+      field.classList.toggle('invalid', bad);
+      el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+      if(bad && !first) first=el;
+      if(bad) ok=false;
+    }
+    if(!ok){
+      resetCopyState();
+      setStatus('필수 항목을 확인해 주세요.','error');
+      if(first) first.focus();
+    }
+    return ok;
+  }
+
+  function onInput(){
+    var field=this.closest('.field');
+    if(field && val(this)){
+      field.classList.remove('invalid');
+      this.setAttribute('aria-invalid','false');
+    }
+    resetCopyState();
+    syncSms();
+  }
+  [fName,fAddr,fShop,fPhone,fInsta].forEach(function(el){ el.addEventListener('input', onInput); });
+
+  function legacyCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.setAttribute('readonly','');
+    ta.setAttribute('aria-hidden','true');
+    ta.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;font-size:16px;';
+    document.body.appendChild(ta);
+    var ok=false;
+    try{
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok=document.execCommand('copy');
+    }catch(e){ ok=false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyText(text){
+    if(navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text).then(function(){ return true; }, function(){ return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+
+  copyBtn.addEventListener('click', function(){
+    if(!validate()) return;
+    var text=buildMessage();
+    copyText(text).then(function(ok){
+      if(ok){
+        copyBtn.classList.add('done');
+        copyLabel.textContent='복사됨!';
+        manual.hidden=true;
+        setStatus('복사되었습니다! 카카오톡 상담창에 붙여넣어 보내 주세요.');
+        if(copyTimer) clearTimeout(copyTimer);
+        copyTimer=setTimeout(function(){
+          copyBtn.classList.remove('done');
+          copyLabel.textContent='내용 복사하기';
+          copyTimer=null;
+        }, 5000);
+      }else{
+        resetCopyState();
+        manualText.value=text;
+        manual.hidden=false;
+        setStatus('복사가 자동으로 되지 않았어요. 아래 내용을 길게 눌러 복사해 주세요.','error');
+        manualText.focus();
+        manualText.setSelectionRange(0, text.length);
+      }
+    });
+    syncSms();
+  });
+
+  smsLink.addEventListener('click', function(e){
+    if(!validate()){ e.preventDefault(); return; }
+    syncSms();
+  });
+
+  form.addEventListener('submit', function(e){ e.preventDefault(); validate(); });
+
+  function focusables(){
+    var nodes=sheet.querySelectorAll('button, [href], input, textarea, select, [tabindex]:not([tabindex="-1"])');
+    return Array.prototype.filter.call(nodes, function(el){
+      return !el.disabled && el.tabIndex!==-1 && el.offsetParent!==null;
+    });
+  }
+
+  function openModal(){
+    if(open) return;
+    open=true;
+    resetCopyState();
+    syncSms();
+    modal.classList.add('is-open');
+    document.documentElement.classList.add('modal-open');
+    openBtn.setAttribute('aria-expanded','true');
+    try{ sheet.focus({preventScroll:true}); }catch(e){ sheet.focus(); }
+    if(page) page.setAttribute('aria-hidden','true');
+  }
+
+  function closeModal(){
+    if(!open) return;
+    open=false;
+    modal.classList.remove('is-open');
+    document.documentElement.classList.remove('modal-open');
+    openBtn.setAttribute('aria-expanded','false');
+    if(page) page.removeAttribute('aria-hidden');
+    resetCopyState();
+    try{ openBtn.focus({preventScroll:true}); }catch(e){ openBtn.focus(); }
+  }
+
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target===modal) closeModal(); });
+
+  document.addEventListener('keydown', function(e){
+    if(!open) return;
+    if(e.key==='Escape' || e.key==='Esc'){
+      e.preventDefault();
+      closeModal();
+      return;
+    }
+    if(e.key!=='Tab') return;
+    var f=focusables();
+    if(!f.length) return;
+    var first=f[0], last=f[f.length-1], active=document.activeElement;
+    if(e.shiftKey){
+      if(active===first || active===sheet || !sheet.contains(active)){ e.preventDefault(); last.focus(); }
+    }else{
+      if(active===last){ e.preventDefault(); first.focus(); }
+    }
+  });
+})();
+</script>
 <script type="text/javascript" src="https://wcs.pstatic.net/wcslog.js"></script>
 <script type="text/javascript">
 if(!wcs_add) var wcs_add = {};
