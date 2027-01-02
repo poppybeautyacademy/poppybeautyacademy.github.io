@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://poppybeautyacademy.github.io/sitemap.xml
+Sitemap: https://poppylashcenter.kr/sitemap.xml
