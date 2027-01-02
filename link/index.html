@@ -408,6 +408,16 @@ html.modal-open,html.modal-open body{overflow:hidden}
   line-height:1.55;
   resize:none;
 }
+.deal-banner{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:720/180;
+  object-fit:cover;
+  border-radius:14px;
+  margin:0 0 14px;
+  background:#141318;
+}
 
 @media (min-width:600px){
   .page{padding-top:60px;padding-bottom:56px}
@@ -483,14 +493,14 @@ html.modal-open,html.modal-open body{overflow:hidden}
       </span>
     </a>
     <a class="card" href="https://pf.kakao.com/_WxiLTG/chat">
-      <img class="thumb" src="img/serum-order.svg" width="60" height="60" alt="" decoding="async">
+      <img class="thumb" src="img/serum-order-thumb.jpg?v=20270102" width="60" height="60" alt="" decoding="async">
       <span class="txt">
         <span class="t">영양제 구매 신청 바로가기</span>
         <span class="s">래쉬애딕트 · 아이원잇 구매 문의 <span class="nw">(카톡)</span></span>
       </span>
     </a>
     <button type="button" class="card" id="dealerOpen" aria-haspopup="dialog" aria-controls="dealerModal" aria-expanded="false">
-      <img class="thumb" src="img/dealer.svg" width="60" height="60" alt="" decoding="async">
+      <img class="thumb" src="img/dealer-thumb.jpg?v=20270102" width="60" height="60" alt="" decoding="async">
       <span class="txt">
         <span class="t">래쉬애딕트 판매점 신청하기</span>
         <span class="s">판매점 취급 · 입점 상담 신청 <span class="nw">(카톡)</span></span>
@@ -554,6 +564,7 @@ html.modal-open,html.modal-open body{overflow:hidden}
 <div class="modal" id="dealerModal" role="dialog" aria-modal="true" aria-labelledby="dealerTitle" aria-describedby="dealerSub">
   <div class="sheet" role="document" tabindex="-1">
     <div class="grab" aria-hidden="true"></div>
+    <img class="deal-banner" src="img/dealer-banner.jpg?v=20270102" width="720" height="180" alt="속눈썹영양제 래쉬애딕트 판매점 입점 문의" decoding="async">
     <div class="sheet-head">
       <div>
         <h2 id="dealerTitle">래쉬애딕트 판매점 입점 신청서</h2>
