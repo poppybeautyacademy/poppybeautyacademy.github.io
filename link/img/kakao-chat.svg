@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="카카오톡 1:1 상담">
+  <rect width="180" height="180" fill="#FEE500"/>
+  <ellipse cx="90" cy="84" rx="47" ry="36" fill="#3C1E1E"/>
+  <path fill="#3C1E1E" d="M64 112 L58 140 L98 118 Z"/>
+  <text x="90" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="29" letter-spacing="1.5" fill="#FEE500">TALK</text>
+</svg>
