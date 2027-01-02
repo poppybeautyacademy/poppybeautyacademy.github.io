@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="매달 2일 밤 10시 온라인 무료교육">
+  <rect width="180" height="180" fill="#FFE1D3"/>
+  <rect x="60" y="34" width="10" height="24" rx="5" fill="#261E1A"/>
+  <rect x="110" y="34" width="10" height="24" rx="5" fill="#261E1A"/>
+  <path fill="#261E1A" d="M52 46h76a14 14 0 0 1 14 14v72a14 14 0 0 1-14 14H52a14 14 0 0 1-14-14V60a14 14 0 0 1 14-14z"/>
+  <path fill="#DE5B3A" d="M52 46h76a14 14 0 0 1 14 14v12H38V60a14 14 0 0 1 14-14z"/>
+  <path fill="#FFF7F1" d="M78 90l32 19-32 19z"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="래쉬애딕트 판매점 신청">
+  <rect width="180" height="180" fill="#E1E7F0"/>
+  <rect x="58" y="78" width="64" height="68" rx="8" fill="#1E2D45"/>
+  <rect x="66" y="100" width="14" height="18" rx="3" fill="#E1E7F0"/>
+  <rect x="100" y="100" width="14" height="18" rx="3" fill="#E1E7F0"/>
+  <rect x="82" y="106" width="16" height="40" rx="3" fill="#E1E7F0"/>
+  <rect x="46" y="50" width="88" height="24" rx="8" fill="#C39A50"/>
+  <circle cx="63" cy="72" r="14" fill="#C39A50"/>
+  <circle cx="90" cy="72" r="14" fill="#C39A50"/>
+  <circle cx="117" cy="72" r="14" fill="#C39A50"/>
+</svg>

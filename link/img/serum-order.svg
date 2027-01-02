@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="영양제 구매 신청">
+  <rect width="180" height="180" fill="#F2E8D8"/>
+  <path fill="#C39A50" d="M130 36q2 10 12 12-10 2-12 12-2-10-12-12 10-2 12-12z"/>
+  <path fill="#C39A50" d="M48 66q1.5 7 8.5 8.5-7 1.5-8.5 8.5-1.5-7-8.5-8.5 7-1.5 8.5-8.5z"/>
+  <path fill="#C39A50" d="M134 120q1.2 5.5 6.7 6.7-5.5 1.2-6.7 6.7-1.2-5.5-6.7-6.7 5.5-1.2 6.7-6.7z"/>
+  <rect x="80" y="28" width="20" height="28" rx="6" fill="#C39A50"/>
+  <rect x="74" y="52" width="32" height="12" rx="4" fill="#261E1A"/>
+  <rect x="66" y="62" width="48" height="84" rx="16" fill="#261E1A"/>
+  <path fill="#D8B470" d="M90 88c-5 8-10 14-10 20a10 10 0 0 0 20 0c0-6-5-12-10-20z"/>
+</svg>
